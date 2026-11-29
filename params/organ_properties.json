@@ -1,0 +1,58 @@
+{
+ "_note": "Organ properties used by the bio-grounded ecosystem. Every number has a source key (see SOURCES.md) or is flagged as a PROXY/ASSUMPTION. 'bone' = red (active) bone marrow compartment, where skeletal metastases seed. Speculative modeling only; no clinical claims.",
+ "pO2_mmHg": {
+  "brain": [33.8, "CARREAU2011_T2", "brain 33.8 +/- 2.6 mmHg"],
+  "lung": [42.8, "CARREAU2011_T2", "lung 42.8 mmHg (median, polarographic electrode)"],
+  "liver": [40.6, "CARREAU2011_T2", "liver 40.6 +/- 5.4 mmHg"],
+  "skin": [24.0, "CARREAU2011_T2", "skin dermal papillae 24 +/- 6.4 mmHg (sub-papillary plexus 35.2, superficial 8)"],
+  "bone": [48.9, "CARREAU2011_T2", "bone marrow 48.9 +/- 4.5 mmHg"],
+  "lymph": [40.0, "PROXY:CARREAU2011_T2", "no human lymph-node tissue pO2 found in this pass; proxy = venous blood 40 mmHg"],
+  "peritoneum": [40.0, "PROXY:CARREAU2011_T2", "no human peritoneal tissue pO2 found in this pass; proxy = venous blood 40 mmHg"]
+ },
+ "blood_flow_pct_CO": {
+  "_note": "ICRP 89 Table 2.40, adult male, % of cardiac output (rest). Arterial (systemic) delivery is what a circulating cell in arterial blood sees; liver total includes portal flow.",
+  "brain": [12.0, "ICRP89_T2_40", "brain 12"],
+  "lung": [2.5, "ICRP89_T2_40", "bronchial tissue 2.5 (systemic arterial); the pulmonary circulation receives all of the cardiac output (first pass)"],
+  "liver_arterial": [6.5, "ICRP89_T2_40", "liver 6.5 arterial"],
+  "liver_total": [25.5, "ICRP89_T2_40", "liver 25.5 total (portal = 19.0)"],
+  "skin": [5.0, "ICRP89_T2_40", "skin 5.0"],
+  "bone": [3.0, "ICRP89_T2_40", "red marrow 3.0 (skeleton total 5.0)"],
+  "skeleton_total": [5.0, "ICRP89_T2_40", "skeleton 5.0"],
+  "lymph": [1.7, "ICRP89_T2_40", "lymph nodes 1.7"],
+  "large_intestine": [4.0, "ICRP89_T2_40", "large intestine 4.0 (used only as a PROXY for peritoneal signal uptake)"],
+  "peritoneum": [null, "NONE", "no ICRP entry; peritoneal seeding modeled as a transcoelomic route, not hematogenous"]
+ },
+ "mass_g": {
+  "_note": "ICRP 89 Table 2.8 (and Table 2.15 for fixed lymphatic tissue), adult male.",
+  "brain": [1450, "ICRP89_T2_8"], "liver": [1800, "ICRP89_T2_8"], "lung": [1200, "ICRP89_T2_8", "lung with blood (tissue only 500)"],
+  "skin": [3300, "ICRP89_T2_8"], "bone": [1170, "ICRP89_T2_8", "active (red) marrow"], "lymph": [730, "ICRP89_T2_15", "fixed lymphatic tissue"],
+  "peritoneum": [null, "NONE", "no mass reference; surface area approximates skin (1.5-2 m2, SOLASS2016); geometry kept schematic"]
+ },
+ "capillary_type": {
+  "_note": "Endothelium class (HENNIGS2021, MASSAGUE2016). Used for the extravasation multiplier.",
+  "liver": ["sinusoidal", "HENNIGS2021;MASSAGUE2016"], "bone": ["sinusoidal", "HENNIGS2021;MASSAGUE2016"],
+  "lung": ["continuous", "MASSAGUE2016"], "skin": ["continuous", "HENNIGS2021"], "brain": ["bbb", "MASSAGUE2016;HENNIGS2021"],
+  "lymph": ["lymphatic_route", "ASSUMPTION", "reached mainly via afferent lymph; modeled as a separate route"],
+  "peritoneum": ["transcoelomic_route", "SOLASS2016;GUAN2025", "serosal surface reached by direct shedding; modeled as a separate route"]
+ },
+ "ecm_kPa": {
+  "_note": "Representative elastic modulus. Modalities differ (AFM, SWE, MRE, rheology): only the log-scale ORDER is used.",
+  "brain": [1.1, "GUIMARAES2020_S1", "AFM 0.4-3.0 kPa (mouse); human MRE shear 1-3 kPa; geometric mid of 0.4-3.0"],
+  "lung": [1.96, "GUIMARAES2020_S1", "human lung AFM 1.96 kPa"],
+  "liver": [5.25, "GUIMARAES2020_S1", "human liver SWE 4.0-6.5 kPa (mid)"],
+  "bone": [2.5, "JANSEN2015", "intact marrow 0.25-24.7 kPa (geometric mean ~2.5)"],
+  "lymph": [9.5, "NECKSWE2017", "normal cervical lymph node SWE 9.5 +/- 4.6 kPa"],
+  "skin": [95.0, "GUIMARAES2020_S1", "human skin SWE 60-130 kPa (mid)"],
+  "peritoneum": [null, "NONE", "no value found; uses the median of the other six (PROXY)"]
+ },
+ "resident_immune_score": {
+  "_note": "ORDINAL ASSUMPTION (0 low, 1 medium, 2 high) built from qualitative facts; no source gives a cross-organ killing rate.",
+  "liver": [2, "GUAN2025;GAO_RADAEVA", "Kupffer cells ~80-90% of resident macrophages; human liver lymphocytes ~30-50% NK"],
+  "lymph": [2, "ASSUMPTION", "secondary lymphoid organ (lymphocyte-dense)"],
+  "lung": [1, "AEGERTER2022", "~1.5e9 alveolar macrophages in one human upper lobe"],
+  "bone": [1, "ASSUMPTION", "haematopoietic marrow; mixed immune / immune-tolerant niche"],
+  "skin": [1, "GUAN2025", "Langerhans cells and dermal macrophages"],
+  "peritoneum": [1, "GUAN2025", "large peritoneal macrophages predominate at steady state"],
+  "brain": [0, "MASSAGUE2016;GUAN2025", "behind the blood-brain barrier; microglia are the only resident macrophages"]
+ }
+}

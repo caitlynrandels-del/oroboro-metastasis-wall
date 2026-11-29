@@ -1,0 +1,1049 @@
+#!/usr/bin/env bash
+# oro — turn an Oroboro (or similar) source tree into a runnable app.
+#
+# Target: macOS, for Swift / visionOS. HTML and Python paths also work on Linux.
+# Never modifies original source files. Generated files go under .oro-build/
+# (or a --build-dir / --in-place location).
+#
+# This script is written for the bash 3.2 that ships with macOS.
+
+set -euo pipefail
+
+ORO_VERSION="0.1.0"
+ORO_HOME=$(cd "$(dirname "$0")" && pwd)
+# If installed as a symlink (e.g. ~/bin/oro), resolve to the real folder
+# so lib/gen_xcode.py can be found.
+if command -v readlink >/dev/null 2>&1; then
+  _oro_link=$(readlink "$0" 2>/dev/null || true)
+  if [ -n "${_oro_link:-}" ]; then
+    case "$_oro_link" in
+      /*) ORO_HOME=$(cd "$(dirname "$_oro_link")" && pwd) ;;
+      *)  ORO_HOME=$(cd "$(dirname "$0")/$(dirname "$_oro_link")" && pwd) ;;
+    esac
+  fi
+fi
+
+DRY_RUN=0
+OPEN_XCODE=0
+NO_BROWSER=0
+GENERATE_ONLY=0
+IN_PLACE=0
+TARGET=vision
+PORT=""
+BIND="127.0.0.1"
+TEAM="${DEVELOPMENT_TEAM:-}"
+BUNDLE_ID=""
+BUNDLE_PREFIX="${ORO_BUNDLE_PREFIX:-com.caitlynrandels}"
+ROOT_VIEW=""
+BUILD_DIR=""
+SIMULATOR_NAME=""
+CMD=""
+SRC=""
+
+log()  { printf '==> %s\n' "$*" >&2; }
+info() { printf '    %s\n' "$*" >&2; }
+warn() { printf 'warning: %s\n' "$*" >&2; }
+die()  { printf 'error: %s\n' "$*" >&2; exit 1; }
+
+is_darwin() { [ "$(uname -s)" = Darwin ]; }
+
+abspath() {
+  python3 -c 'import os,sys; print(os.path.abspath(os.path.expanduser(sys.argv[1])))' "$1"
+}
+
+oro_gen() {
+  if [ ! -f "$ORO_HOME/lib/gen_xcode.py" ]; then
+    die "cannot find $ORO_HOME/lib/gen_xcode.py — install the whole oroboro-launcher folder, not just the oro script (see README.md)."
+  fi
+  python3 "$ORO_HOME/lib/gen_xcode.py" "$@"
+}
+
+usage() {
+  cat <<'EOF'
+oro — turn source files into a runnable app (HTML, Python, or visionOS / Swift)
+
+Usage:
+  oro [options] [command] [path]
+
+Commands:
+  run       Auto-detect the path and run it (default)
+  serve     Treat the path as a web app and serve it
+  vision    Treat the path as a Swift / visionOS (or --ios / --mac) app
+  python    Treat the path as a Python entry point
+  deploy    Enable GitHub Pages for a git repo (never happens implicitly)
+  doctor    Check the toolchain and print install commands for anything missing
+  help      Show this help
+
+Options:
+  --dry-run         Print the steps without writing files or running commands
+  --generate-only   For Swift: write project.yml and .xcodeproj, then stop
+  --in-place        Write the Xcode project next to the sources (not in .oro-build)
+  --open            Open the generated project in Xcode instead of building
+  --mac / --ios     Target macOS or iOS instead of visionOS
+  --no-browser      Serve HTML but do not open a browser
+  --port N          HTTP port (default 8000, or the next free port)
+  --team ID         Apple Developer Team ID (or set DEVELOPMENT_TEAM)
+  --bundle-id ID    Override the generated bundle identifier
+  --root-view Name  SwiftUI view to wrap when there is no @main
+  --build-dir DIR   Where to write generated files
+  --simulator NAME  visionOS / iOS simulator device name
+  -h, --help        Show this help
+  -v, --version     Show version
+
+Examples (her real repos):
+  oro doctor
+  oro /path/to/oroboro-relay                  # serves index.html
+  oro /path/to/Oroboro/index.html.txt         # copies to index.html, then serves
+  oro vision /path/to/VisionRxGuesstimate     # Vision Pro simulator (Mac only)
+  oro vision --open /path/to/VisionRxGuesstimate
+  oro deploy /path/to/oroboro-relay           # enable GitHub Pages via gh
+  make vision SRC=/path/to/VisionRxGuesstimate
+
+The compiled .app cannot be built on Linux. On a Mac with Xcode and the
+visionOS platform installed, `oro vision /path/to/VisionRxGuesstimate`
+is the one command that builds and launches the eyesight-test app in the
+Vision Pro simulator.
+EOF
+}
+
+# ---------- doctor ----------
+
+have_cmd() { command -v "$1" >/dev/null 2>&1; }
+
+print_check() {
+  # print_check OK|MISS|SKIP name detail
+  printf '  %-6s %-16s %s\n' "$1" "$2" "$3"
+}
+
+cmd_doctor() {
+  echo "oro $ORO_VERSION — toolchain check"
+  echo "host: $(uname -s) $(uname -m)"
+  if ! is_darwin; then
+    echo
+    echo "This machine is not macOS."
+    echo "HTML and Python paths can be tested here."
+    echo "Swift / visionOS / Xcode / simulator steps can only run on a Mac with Xcode."
+    echo "A compiled .app cannot be produced on Linux."
+    echo
+  fi
+
+  if have_cmd python3; then
+    print_check OK python3 "$(command -v python3) ($(python3 --version 2>&1))"
+  else
+    print_check MISS python3 "Install Python 3:  brew install python    (or use the python3 that ships with macOS)"
+  fi
+
+  if have_cmd gh; then
+    print_check OK gh "$(command -v gh) ($(gh --version 2>/dev/null | head -1))"
+  else
+    print_check MISS gh "Install GitHub CLI:  brew install gh   &&  gh auth login"
+  fi
+
+  if is_darwin; then
+    if have_cmd xcode-select && xcode-select -p >/dev/null 2>&1; then
+      print_check OK "xcode-select" "$(xcode-select -p)"
+    else
+      print_check MISS "xcode-select" "Install Xcode from the App Store, then:"
+      info "sudo xcode-select -s /Applications/Xcode.app/Contents/Developer"
+      info "sudo xcodebuild -license accept"
+      info "Command Line Tools alone (xcode-select --install) are not enough for visionOS."
+    fi
+
+    if have_cmd xcodebuild; then
+      print_check OK xcodebuild "$(xcodebuild -version 2>/dev/null | tr '\n' ' ')"
+    else
+      print_check MISS xcodebuild "Needs a full Xcode install, not only Command Line Tools."
+    fi
+
+    if have_cmd xcodebuild && xcodebuild -showsdks 2>/dev/null | grep -Eq 'xros|xrsimulator|visionOS'; then
+      print_check OK "visionOS SDK" "$(xcodebuild -showsdks 2>/dev/null | grep -E 'xros|xrsimulator|visionOS' | tr '\n' ';' )"
+    else
+      print_check MISS "visionOS SDK" "In Xcode: Settings > Platforms > download visionOS, or run:"
+      info "xcodebuild -downloadPlatform visionOS"
+    fi
+
+    if have_cmd xcrun && xcrun simctl list runtimes 2>/dev/null | grep -Eq 'visionOS|xrOS'; then
+      print_check OK "visionOS runtime" "$(xcrun simctl list runtimes 2>/dev/null | grep -E 'visionOS|xrOS' | head -3 | tr '\n' ';' )"
+    else
+      print_check MISS "visionOS runtime" "Install the visionOS simulator runtime in Xcode > Settings > Platforms."
+    fi
+
+    if have_cmd xcodegen; then
+      print_check OK xcodegen "$(command -v xcodegen) ($(xcodegen --version 2>/dev/null | head -1))"
+    else
+      print_check MISS xcodegen "Optional. oro can write a .xcodeproj itself. For XcodeGen:  brew install xcodegen"
+    fi
+
+    if have_cmd brew; then
+      print_check OK brew "$(command -v brew)"
+    else
+      print_check SKIP brew "Not required. Install from https://brew.sh if you want it to install xcodegen or gh."
+    fi
+  else
+    print_check SKIP xcodebuild "not macOS — cannot run"
+    print_check SKIP "visionOS SDK" "not macOS — cannot run"
+    print_check SKIP "visionOS runtime" "not macOS — cannot run"
+    print_check SKIP xcodegen "not macOS — cannot run (oro still writes project.yml and a .xcodeproj here)"
+  fi
+
+  if [ -f "$ORO_HOME/lib/gen_xcode.py" ]; then
+    print_check OK "oro generator" "$ORO_HOME/lib/gen_xcode.py"
+  else
+    print_check MISS "oro generator" "lib/gen_xcode.py is missing next to the oro script"
+  fi
+}
+
+# ---------- HTML detection & serve ----------
+
+is_html_file() {
+  python3 - "$1" <<'PY'
+import sys
+from pathlib import Path
+p = Path(sys.argv[1])
+if not p.is_file():
+    sys.exit(1)
+name = p.name
+lower = name.lower()
+if lower.endswith((".html", ".htm", ".html.txt", ".htm.txt")) or name in {".html", ".htm"}:
+    sys.exit(0)
+try:
+    head = p.read_bytes()[:4096].lstrip()
+except OSError:
+    sys.exit(1)
+if b"\0" in head:
+    sys.exit(1)
+h = head.lower()
+if h.startswith(b"<!doctype html") or h.startswith(b"<html") or b"<html" in h[:400] or b"react artifact" in h:
+    sys.exit(0)
+sys.exit(1)
+PY
+}
+
+find_html_in_dir() {
+  # stdout: chosen file. Prefer index.html, then known typo / hidden names, then any html.
+  python3 - "$1" <<'PY'
+import os, sys
+from pathlib import Path
+root = Path(sys.argv[1])
+cands = []
+for dirpath, dirnames, filenames in os.walk(root):
+    dirnames[:] = [d for d in dirnames if d not in {".git", ".oro-build", "node_modules"}]
+    for fn in filenames:
+        p = Path(dirpath) / fn
+        name, lower = p.name, p.name.lower()
+        score = 50
+        if name == "index.html":
+            score = 0
+        elif lower == "index.html":
+            score = 1
+        elif lower == "index.html.txt":
+            score = 2
+        elif lower == "indelx.html":
+            score = 3
+        elif name in {".html", ".htm"}:
+            score = 4
+        elif lower.endswith((".html", ".htm")):
+            score = 10
+        elif lower.endswith(".html.txt"):
+            score = 11
+        else:
+            continue
+        # prefer files closer to the root
+        depth = len(p.relative_to(root).parts)
+        cands.append((score, depth, str(p)))
+if not cands:
+    sys.exit(1)
+cands.sort()
+print(cands[0][2])
+PY
+}
+
+find_free_port() {
+  python3 - "${1:-8000}" <<'PY'
+import socket, sys
+p = int(sys.argv[1])
+for port in range(p, p + 30):
+    s = socket.socket()
+    try:
+        s.bind(("127.0.0.1", port))
+        s.close()
+        print(port)
+        sys.exit(0)
+    except OSError:
+        s.close()
+sys.exit(1)
+PY
+}
+
+prepare_html_serve_dir() {
+  # Sets global SERVE_DIR and INDEX_NOTE. Copies oddly named files to index.html
+  # without destroying the original. Also mirrors sibling assets.
+  local src="$1"
+  local srcdir srcfile dest
+  if [ -d "$src" ]; then
+    srcfile=$(find_html_in_dir "$src") || die "no HTML file found in $src"
+    srcdir=$(dirname "$srcfile")
+  else
+    srcfile=$src
+    srcdir=$(dirname "$srcfile")
+  fi
+  local base
+  base=$(basename "$srcfile")
+  if [ "$base" = "index.html" ]; then
+    SERVE_DIR=$srcdir
+    INDEX_NOTE="using existing $srcfile"
+    return 0
+  fi
+  local build
+  build=${BUILD_DIR:-$(abspath "$srcdir/.oro-build")}
+  dest="$build/serve"
+  if [ "$DRY_RUN" -eq 1 ]; then
+    SERVE_DIR=$dest
+    INDEX_NOTE="would copy $srcfile -> $dest/index.html (original kept)"
+    return 0
+  fi
+  mkdir -p "$dest"
+  # Mirror siblings so relative JS/CSS still load
+  python3 - "$srcdir" "$dest" "$srcfile" <<'PY'
+import os, sys, shutil
+from pathlib import Path
+srcdir, dest, srcfile = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+dest.mkdir(parents=True, exist_ok=True)
+for item in srcdir.iterdir():
+    if item.name in {".git", ".oro-build"}:
+        continue
+    target = dest / item.name
+    if target.exists() or target.is_symlink():
+        continue
+    try:
+        os.symlink(item.resolve(), target)
+    except OSError:
+        if item.is_dir():
+            shutil.copytree(item, target)
+        else:
+            shutil.copy2(item, target)
+shutil.copy2(srcfile, dest / "index.html")
+PY
+  SERVE_DIR=$dest
+  INDEX_NOTE="copied $srcfile -> $dest/index.html (original kept)"
+}
+
+open_browser() {
+  local url=$1
+  if [ "$NO_BROWSER" -eq 1 ]; then
+    info "not opening a browser (--no-browser)"
+    return 0
+  fi
+  if is_darwin && have_cmd open; then
+    open "$url" || true
+  elif [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && have_cmd xdg-open; then
+    xdg-open "$url" || true
+  else
+    info "no display / browser opener; visit $url yourself"
+  fi
+}
+
+cmd_serve() {
+  local src
+  src=$(abspath "${1:-.}")
+  [ -e "$src" ] || die "path not found: $src"
+  prepare_html_serve_dir "$src"
+  local port
+  if [ -n "$PORT" ]; then
+    port=$PORT
+  else
+    port=$(find_free_port 8000) || die "no free port in 8000-8030"
+  fi
+  local url="http://${BIND}:${port}/"
+  log "HTML app"
+  info "$INDEX_NOTE"
+  info "serve dir: $SERVE_DIR"
+  info "url:       $url"
+  if [ "$DRY_RUN" -eq 1 ]; then
+    info "dry-run: would run: python3 -m http.server $port --bind $BIND   (cwd $SERVE_DIR)"
+    return 0
+  fi
+  open_browser "$url"
+  log "serving (Ctrl-C to stop)"
+  ( cd "$SERVE_DIR" && exec python3 -m http.server "$port" --bind "$BIND" )
+}
+
+# ---------- GitHub Pages deploy ----------
+
+git_owner_repo() {
+  local dir=$1
+  local url
+  url=$(git -C "$dir" remote get-url origin 2>/dev/null) || return 1
+  ORO_GIT_URL="$url" python3 -c "import os,re,sys
+url=os.environ['ORO_GIT_URL'].strip().replace(chr(92),'/')
+if url.endswith('.git'):
+    url=url[:-4]
+m=re.search(r'github.com[:/]([^/]+/[^/]+)/?$', url)
+if not m:
+    sys.exit(1)
+print(m.group(1).rstrip('/'))
+"
+}
+
+cmd_deploy() {
+  local src
+  src=$(abspath "${1:-.}")
+  [ -e "$src" ] || die "path not found: $src"
+  local repo
+  if [ -d "$src" ]; then
+    repo=$src
+  else
+    repo=$(dirname "$src")
+  fi
+  git -C "$repo" rev-parse --is-inside-work-tree >/dev/null 2>&1 || die "not a git repo: $repo"
+  local slugs branch
+  slugs=$(git_owner_repo "$repo") || die "origin is not a GitHub remote"
+  branch=$(git -C "$repo" rev-parse --abbrev-ref HEAD)
+  local pages_url="https://${slugs%/*}.github.io/${slugs#*/}/"
+  log "GitHub Pages deploy for $slugs (branch $branch)"
+  # Homepage name check
+  if [ ! -f "$repo/index.html" ] && [ ! -f "$repo/docs/index.html" ]; then
+    warn "no index.html at the repo root or in docs/ — Pages will 404 until you commit a lowercase index.html"
+    warn "oro will not rename or commit files for you. It can serve a local copy:  oro serve $repo"
+  fi
+  if [ "$DRY_RUN" -eq 1 ]; then
+    info "dry-run: would run:"
+    info "  gh api repos/$slugs/pages || gh api -X POST repos/$slugs/pages -f source[branch]=$branch -f source[path]=/"
+    info "expected URL: $pages_url"
+    return 0
+  fi
+  have_cmd gh || die "gh is not installed.  brew install gh   &&  gh auth login"
+  if gh api "repos/$slugs/pages" >/dev/null 2>&1; then
+    log "Pages already enabled"
+  else
+    log "enabling Pages on branch $branch, path /"
+    gh api -X POST "repos/$slugs/pages" \
+      -H "Accept: application/vnd.github+json" \
+      -f "source[branch]=$branch" \
+      -f "source[path]=/" >/dev/null
+  fi
+  info "Pages URL: $pages_url"
+  info "It can take a minute to go live. oro did not commit or push any files."
+}
+
+# ---------- Python ----------
+
+py_entry_for() {
+  python3 - "$1" <<'PY'
+import sys
+from pathlib import Path
+p = Path(sys.argv[1])
+if p.is_file() and p.suffix == ".py":
+    print(p)
+    sys.exit(0)
+if p.is_file() and p.name == "Open Native App":
+    print(p)
+    sys.exit(0)
+if not p.is_dir():
+    sys.exit(1)
+for name in ("run_desktop.py", "main.py", "server.py", "app.py", "bridge.py"):
+    c = p / name
+    if c.is_file():
+        print(c)
+        sys.exit(0)
+# a single python file in the directory
+pys = [x for x in p.iterdir() if x.is_file() and x.suffix == ".py"]
+if len(pys) == 1:
+    print(pys[0])
+    sys.exit(0)
+sys.exit(1)
+PY
+}
+
+warn_python_refs() {
+  python3 - "$1" <<'PY'
+import ast, os, sys
+from pathlib import Path
+entry = Path(sys.argv[1]).resolve()
+root = entry.parent
+# search nearby project root (one level up if this is in a subfolder of a repo)
+proj = root
+if (root / "api").is_dir() or (root / "engine").is_dir():
+    proj = root
+elif (root.parent / "api").is_dir() or (root.parent / "engine").is_dir():
+    proj = root.parent
+
+missing = []
+# parse string literals that look like project-relative paths
+texts = []
+for p in [entry, *proj.rglob("*.py")]:
+    if ".oro-build" in p.parts or ".git" in p.parts:
+        continue
+    if p.parent != entry.parent and p.parent != proj and proj not in p.parents:
+        # keep it to the entry and the project tree we identified
+        if proj not in p.resolve().parents and p.parent != proj:
+            continue
+    try:
+        src = p.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        continue
+    try:
+        tree = ast.parse(src)
+    except SyntaxError:
+        continue
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, str):
+            s = node.value
+            if s.endswith((".html", ".json", ".css", ".js", ".csv")) or "/" in s and not s.startswith(("http://", "https://", "/usr", "/System", "/Library")):
+                if any(k in s for k in ("cockpit", "index.html", "static", "templates", "assets")) or s.endswith((".html", ".json")):
+                    # resolve relative to the file and to proj
+                    for base in (p.parent, proj):
+                        cand = (base / s)
+                        # also os.path.join(base_path, "cockpit", "index.html") style already in s
+                        pass
+                    missing.append((p, s))
+
+# Direct known references: cockpit/index.html next to the entry or project
+for label, cand in (
+    ("cockpit/index.html", proj / "cockpit" / "index.html"),
+    ("cockpit/index.html", entry.parent / "cockpit" / "index.html"),
+):
+    if "cockpit" in str(entry.read_text(encoding="utf-8", errors="replace")):
+        if not cand.exists() and cand == (proj / "cockpit" / "index.html"):
+            print(f"missing referenced file: {cand} (opened by {entry.name})")
+
+# Case-sensitive import check: engine.world vs engine/World.py
+src_all = []
+for p in proj.rglob("*.py"):
+    if ".git" in p.parts:
+        continue
+    try:
+        src_all.append((p, p.read_text(encoding="utf-8", errors="replace")))
+    except OSError:
+        pass
+for p, src in src_all:
+    for line in src.splitlines():
+        line_s = line.strip()
+        if line_s.startswith("from engine.") or line_s.startswith("import engine."):
+            # from engine.world import World
+            mod = line_s.split()[1]  # engine.world
+            parts = mod.split(".")
+            if parts[0] != "engine":
+                continue
+            # walk
+            cur = proj / "engine"
+            ok = True
+            # first component is engine itself
+            rest = parts[1:]
+            if not rest:
+                continue
+            # only check the file for the last component
+            folder = proj
+            for comp in parts[:-1]:
+                folder = folder / comp
+            # try exact and common case variants
+            last = parts[-1] + ".py"
+            exact = folder / last
+            if not exact.exists():
+                found = None
+                if folder.is_dir():
+                    for child in folder.iterdir():
+                        if child.name.lower() == last.lower():
+                            found = child
+                            break
+                if found is not None:
+                    print(f"import case mismatch: {p.relative_to(proj) if proj in p.parents or p.parent==proj else p} has `{line_s}` but the file on disk is {found}")
+                elif not exact.exists():
+                    # only report if engine dir exists
+                    if (proj / "engine").exists():
+                        print(f"missing module for `{line_s}` (looked for {exact})")
+PY
+}
+
+cmd_python() {
+  local src
+  src=$(abspath "${1:-.}")
+  [ -e "$src" ] || die "path not found: $src"
+  local entry
+  entry=$(py_entry_for "$src") || die "no Python entry point found in $src (looked for run_desktop.py, main.py, server.py, app.py)"
+  log "Python app"
+  info "entry: $entry"
+  warn_python_refs "$entry" 2>&1 | sort -u >&2 || true
+  if [ "$DRY_RUN" -eq 1 ]; then
+    info "dry-run: would run:"
+    info "  cd $(dirname "$entry") && PYTHONPATH=$(cd "$(dirname "$entry")" && pwd) python3 $entry"
+    return 0
+  fi
+  local dir
+  dir=$(dirname "$entry")
+  log "running $entry"
+  ( cd "$dir" && PYTHONPATH="${PYTHONPATH:-}:$dir:$(cd "$dir/.." && pwd)" python3 "$entry" )
+}
+
+
+# ---------- Swift / visionOS ----------
+
+looks_like_swift() {
+  if [ -f "$1" ] && echo "$1" | grep -q '\.swift$'; then
+    return 0
+  fi
+  if [ -d "$1" ] && find "$1" -name '*.swift' -not -path '*/.git/*' -not -path '*/.oro-build/*' | grep -q .; then
+    return 0
+  fi
+  return 1
+}
+
+source_root_for_swift() {
+  # If given a single .swift file, the root is its directory (or parent if we
+  # want siblings). If given a folder, use the folder.
+  if [ -f "$1" ]; then
+    dirname "$1"
+  else
+    printf '%s\n' "$1"
+  fi
+}
+
+choose_build_dir() {
+  local root=$1
+  if [ -n "$BUILD_DIR" ]; then
+    abspath "$BUILD_DIR"
+    return
+  fi
+  if [ "$IN_PLACE" -eq 1 ]; then
+    printf '%s\n' "$root"
+    return
+  fi
+  printf '%s\n' "$root/.oro-build"
+}
+
+maybe_offer_xcodegen() {
+  if have_cmd xcodegen; then
+    return 0
+  fi
+  warn "xcodegen is not installed. oro already wrote a .xcodeproj you can use."
+  info "To install XcodeGen later:  brew install xcodegen"
+  if is_darwin && have_cmd brew && [ -t 0 ] && [ "$DRY_RUN" -eq 0 ]; then
+    printf 'Install xcodegen with Homebrew now? [y/N] ' >&2
+    local ans
+    read ans || true
+    case "$ans" in
+      y|Y|yes|YES)
+        brew install xcodegen
+        ;;
+    esac
+  fi
+}
+
+xcodebuild_destination() {
+  # stdout: -destination value
+  local platform=$1
+  if [ "$platform" = mac ]; then
+    printf '%s\n' "platform=macOS"
+    return
+  fi
+  if [ "$platform" = ios ]; then
+    if [ -n "$SIMULATOR_NAME" ]; then
+      printf '%s\n' "platform=iOS Simulator,name=$SIMULATOR_NAME"
+      return
+    fi
+    printf '%s\n' "platform=iOS Simulator,name=iPhone 16"
+    return
+  fi
+  # visionOS
+  if [ -n "$SIMULATOR_NAME" ]; then
+    printf '%s\n' "platform=visionOS Simulator,name=$SIMULATOR_NAME"
+    return
+  fi
+  # Prefer an actually installed simulator when simctl is available
+  if have_cmd xcrun; then
+    local picked
+    picked=$(xcrun simctl list devices available 2>/dev/null | python3 - <<'PY' || true
+import sys, re
+text = sys.stdin.read()
+runtime = None
+for line in text.splitlines():
+    m = re.match(r"^-- (.+) --$", line.strip())
+    if m:
+        runtime = m.group(1)
+        continue
+    if not runtime:
+        continue
+    if "visionOS" in runtime or "xrOS" in runtime or "xros" in runtime.lower():
+        # example:     Apple Vision Pro (2nd generation) (UDID) (Shutdown)
+        dm = re.search(r"^\s+(.+?)\s+\(([0-9A-F-]{8,})\)", line)
+        if dm and "unavailable" not in line.lower():
+            print(dm.group(1).strip())
+            sys.exit(0)
+sys.exit(1)
+PY
+)
+    if [ -n "${picked:-}" ]; then
+      printf '%s\n' "platform=visionOS Simulator,name=$picked"
+      return
+    fi
+  fi
+  printf '%s\n' "platform=visionOS Simulator,name=Apple Vision Pro"
+}
+
+simctl_udid_for_dest() {
+  # Best-effort: first available visionOS (or iOS) device UDID
+  local kind=$1
+  xcrun simctl list devices available 2>/dev/null | python3 - "$kind" <<'PY'
+import sys, re
+kind = sys.argv[1]
+text = sys.stdin.read()
+runtime = None
+want = ("visionOS", "xrOS") if kind == "vision" else ("iOS",)
+for line in text.splitlines():
+    m = re.match(r"^-- (.+) --$", line.strip())
+    if m:
+        runtime = m.group(1)
+        continue
+    if not runtime:
+        continue
+    if not any(w in runtime for w in want):
+        continue
+    dm = re.search(r"\(([0-9A-F-]{8,})\)", line)
+    if dm and "unavailable" not in line.lower():
+        print(dm.group(1))
+        sys.exit(0)
+sys.exit(1)
+PY
+}
+
+cmd_vision() {
+  local src root build plat
+  src=$(abspath "${1:-.}")
+  [ -e "$src" ] || die "path not found: $src"
+  looks_like_swift "$src" || die "no .swift files in $src"
+  root=$(abspath "$(source_root_for_swift "$src")")
+  build=$(choose_build_dir "$root")
+  plat=$TARGET
+  case "$plat" in
+    vision|ios|mac) ;;
+    *) die "unknown target $plat" ;;
+  esac
+
+  log "Swift / ${plat} app"
+  info "source: $root"
+  info "output: $build"
+
+  if [ "$DRY_RUN" -eq 1 ]; then
+    info "dry-run: would generate project.yml and VisionRx-style .xcodeproj in $build"
+    info "dry-run: generator command:"
+    info "  python3 $ORO_HOME/lib/gen_xcode.py --root $root --out $build --platform $plat ${BUNDLE_ID:+--bundle-id $BUNDLE_ID} ${TEAM:+--team $TEAM}"
+    dest=$(xcodebuild_destination "$plat")
+    info "dry-run: if xcodegen is installed:  xcodegen generate --spec $build/project.yml --project $build"
+    if [ "$OPEN_XCODE" -eq 1 ]; then
+      info "dry-run: would open the .xcodeproj in Xcode"
+    elif [ "$GENERATE_ONLY" -eq 1 ]; then
+      info "dry-run: --generate-only, would stop after writing the project"
+    else
+      info "dry-run: would run (Mac only; a .app cannot be compiled on Linux):"
+      info "  xcodebuild -project $build/<Name>.xcodeproj -scheme <Name> -configuration Debug -destination '$dest' -derivedDataPath $build/DerivedData CODE_SIGNING_ALLOWED=NO build"
+      if [ "$plat" = vision ] || [ "$plat" = ios ]; then
+        info "  xcrun simctl boot <udid>"
+        info "  xcrun simctl install booted <App.app>"
+        info "  xcrun simctl launch booted <bundle id>"
+      elif [ "$plat" = mac ]; then
+        info "  open <App.app>"
+      fi
+    fi
+    # Analyze only (no writes)
+    PYTHONPATH="$ORO_HOME/lib${PYTHONPATH:+:$PYTHONPATH}" python3 - "$root" <<'PY' >&2
+import sys
+from pathlib import Path
+import gen_xcode
+root = Path(sys.argv[1])
+files = [p for p in gen_xcode.iter_apple_files(root) if p.suffix == ".swift"]
+info = gen_xcode.analyze(files)
+print("    files: " + ", ".join(p.name for p in files))
+print("    has_main: %s" % info["has_main"])
+print("    root_view: %s" % info["root_view"])
+print("    uses_camera: %s" % info["uses_camera"])
+if not info["has_main"]:
+    print("    would generate an App wrapper around %s (original sources untouched)" % info["root_view"])
+if info["missing_types"]:
+    print("    warning: types used but not defined in this tree: " + ", ".join(info["missing_types"]))
+    print("    xcodebuild will fail until those types exist. oro will not invent them.")
+PY
+    return 0
+  fi
+
+  mkdir -p "$build"
+  local gen_args
+  gen_args="--root $root --out $build --platform $plat"
+  if [ -n "$BUNDLE_ID" ]; then
+    set -- --root "$root" --out "$build" --platform "$plat" --bundle-id "$BUNDLE_ID" --bundle-prefix "$BUNDLE_PREFIX"
+  else
+    set -- --root "$root" --out "$build" --platform "$plat" --bundle-prefix "$BUNDLE_PREFIX"
+  fi
+  if [ -n "$TEAM" ]; then
+    set -- "$@" --team "$TEAM"
+  fi
+  if [ -n "$ROOT_VIEW" ]; then
+    set -- "$@" --root-view "$ROOT_VIEW"
+  fi
+  log "generating Xcode project (sources are not edited)"
+  oro_gen "$@"
+  local proj yml name_guess
+  yml="$build/project.yml"
+  # Find the xcodeproj
+  proj=$(ls -d "$build"/*.xcodeproj 2>/dev/null | head -1 || true)
+  [ -n "$proj" ] || die "generator did not produce a .xcodeproj in $build"
+  name_guess=$(basename "$proj" .xcodeproj)
+  info "project: $proj"
+  info "spec:    $yml"
+
+  if have_cmd xcodegen; then
+    log "running xcodegen generate"
+    xcodegen generate --spec "$yml" --project "$build"
+    proj=$(ls -d "$build"/*.xcodeproj 2>/dev/null | head -1)
+  else
+    maybe_offer_xcodegen
+    if have_cmd xcodegen; then
+      xcodegen generate --spec "$yml" --project "$build"
+      proj=$(ls -d "$build"/*.xcodeproj 2>/dev/null | head -1)
+    else
+      info "using the .xcodeproj oro wrote (xcodegen not installed)"
+    fi
+  fi
+
+  if [ "$GENERATE_ONLY" -eq 1 ]; then
+    log "generate-only: done"
+    info "on a Mac:  oro vision $root"
+    info "or open:   $proj"
+    return 0
+  fi
+
+  if [ "$OPEN_XCODE" -eq 1 ]; then
+    is_darwin || die "--open requires macOS and Xcode"
+    log "opening $proj in Xcode"
+    open -a Xcode "$proj"
+    return 0
+  fi
+
+  if ! is_darwin; then
+    echo >&2
+    warn "The Xcode project was generated, but a .app cannot be compiled on Linux."
+    info "Copy this folder to a Mac (or unzip VisionRxGuesstimate-xcode.zip) and run:"
+    info "  oro vision $root"
+    info "or open $proj in Xcode and press Run, with the Apple Vision Pro simulator selected."
+    return 0
+  fi
+
+  have_cmd xcodebuild || die "xcodebuild not found. Install Xcode and run: oro doctor"
+
+  local dest derived app_path bundle
+  dest=$(xcodebuild_destination "$plat")
+  derived="$build/DerivedData"
+  mkdir -p "$derived"
+  log "building with xcodebuild"
+  info "destination: $dest"
+  # For the simulator, skip signing. A physical device needs DEVELOPMENT_TEAM.
+  local sign_args
+  sign_args="CODE_SIGNING_ALLOWED=NO"
+  if [ -n "$TEAM" ]; then
+    sign_args="DEVELOPMENT_TEAM=$TEAM"
+  fi
+  xcodebuild \
+    -project "$proj" \
+    -scheme "$name_guess" \
+    -configuration Debug \
+    -destination "$dest" \
+    -derivedDataPath "$derived" \
+    $sign_args \
+    build
+
+  # Locate the built .app
+  app_path=$(find "$derived" -name "${name_guess}.app" -type d 2>/dev/null | head -1 || true)
+  [ -n "$app_path" ] || die "build finished but ${name_guess}.app was not found under $derived"
+  # bundle id from Info.plist if plutil/PlistBuddy exists, else the one we generated
+  bundle=$BUNDLE_ID
+  if [ -z "$bundle" ]; then
+    if have_cmd defaults; then
+      bundle=$(defaults read "$app_path/Info" CFBundleIdentifier 2>/dev/null || true)
+    fi
+    if [ -z "$bundle" ]; then
+      bundle=$(python3 - "$yml" <<'PY'
+import sys, re
+text = open(sys.argv[1], encoding="utf-8").read()
+m = re.search(r"PRODUCT_BUNDLE_IDENTIFIER:\s*(\S+)", text)
+print(m.group(1).strip().strip('"') if m else "")
+PY
+)
+    fi
+  fi
+  log "built $app_path"
+  info "bundle id: $bundle"
+
+  if [ "$plat" = mac ]; then
+    log "opening $app_path"
+    open "$app_path"
+    return 0
+  fi
+
+  # Boot simulator, install, launch
+  local kind=vision
+  [ "$plat" = ios ] && kind=ios
+  local udid
+  udid=$(simctl_udid_for_dest "$kind" || true)
+  if [ -z "${udid:-}" ]; then
+    die "no available ${plat} simulator. Install the runtime in Xcode > Settings > Platforms, then re-run."
+  fi
+  log "booting simulator $udid"
+  xcrun simctl boot "$udid" 2>/dev/null || true
+  # Opening the Simulator app makes the window visible (visionOS included in recent Xcode)
+  open -a Simulator 2>/dev/null || true
+  log "installing $app_path"
+  xcrun simctl install "$udid" "$app_path"
+  log "launching $bundle"
+  xcrun simctl launch "$udid" "$bundle"
+  log "launched in the ${plat} simulator"
+}
+
+# ---------- auto-detect ----------
+
+detect_kind() {
+  # stdout: html|python|swift|unknown  (and a hint on stderr)
+  local src=$1
+  if [ -f "$src" ]; then
+    if echo "$src" | grep -q '\.swift$'; then
+      echo swift
+      return
+    fi
+    if echo "$src" | grep -q '\.py$' || [ "$(basename "$src")" = "Open Native App" ]; then
+      echo python
+      return
+    fi
+    if is_html_file "$src"; then
+      echo html
+      return
+    fi
+    echo unknown
+    return
+  fi
+  # directory: prefer a real index.html web app, mention swift if also present
+  local has_html=0 has_swift=0 has_py=0
+  if find_html_in_dir "$src" >/dev/null 2>&1; then
+    has_html=1
+  fi
+  if looks_like_swift "$src"; then
+    has_swift=1
+  fi
+  if py_entry_for "$src" >/dev/null 2>&1; then
+    has_py=1
+  fi
+  if [ "$has_html" -eq 1 ] && [ "$has_swift" -eq 1 ]; then
+    warn "this folder has both a web app and Swift sources. Running the web app. For visionOS:  oro vision $src" >&2
+    echo html
+    return
+  fi
+  if [ "$has_html" -eq 1 ]; then
+    echo html
+    return
+  fi
+  if [ "$has_swift" -eq 1 ]; then
+    echo swift
+    return
+  fi
+  if [ "$has_py" -eq 1 ]; then
+    echo python
+    return
+  fi
+  echo unknown
+}
+
+cmd_run() {
+  local src
+  src=$(abspath "${1:-.}")
+  [ -e "$src" ] || die "path not found: $src"
+  local kind
+  kind=$(detect_kind "$src")
+  case "$kind" in
+    html)   cmd_serve "$src" ;;
+    python) cmd_python "$src" ;;
+    swift)  cmd_vision "$src" ;;
+    *)
+      die "could not tell how to run $src (no HTML, Python entry, or Swift sources). Try: oro serve|python|vision $src"
+      ;;
+  esac
+}
+
+# ---------- argv ----------
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --dry-run) DRY_RUN=1; shift ;;
+    --generate-only) GENERATE_ONLY=1; shift ;;
+    --in-place) IN_PLACE=1; shift ;;
+    --open) OPEN_XCODE=1; shift ;;
+    --mac) TARGET=mac; shift ;;
+    --ios) TARGET=ios; shift ;;
+    --vision) TARGET=vision; shift ;;
+    --no-browser) NO_BROWSER=1; shift ;;
+    --port)
+      [ $# -ge 2 ] || die "--port needs a value"
+      PORT=$2; shift 2
+      ;;
+    --bind)
+      [ $# -ge 2 ] || die "--bind needs a value"
+      BIND=$2; shift 2
+      ;;
+    --team)
+      [ $# -ge 2 ] || die "--team needs a value"
+      TEAM=$2; shift 2
+      ;;
+    --bundle-id)
+      [ $# -ge 2 ] || die "--bundle-id needs a value"
+      BUNDLE_ID=$2; shift 2
+      ;;
+    --root-view)
+      [ $# -ge 2 ] || die "--root-view needs a value"
+      ROOT_VIEW=$2; shift 2
+      ;;
+    --build-dir)
+      [ $# -ge 2 ] || die "--build-dir needs a value"
+      BUILD_DIR=$2; shift 2
+      ;;
+    --simulator)
+      [ $# -ge 2 ] || die "--simulator needs a value"
+      SIMULATOR_NAME=$2; shift 2
+      ;;
+    -h|--help) usage; exit 0 ;;
+    -v|--version) printf 'oro %s\n' "$ORO_VERSION"; exit 0 ;;
+    run|serve|vision|python|deploy|doctor|help)
+      CMD=$1
+      shift
+      ;;
+    --)
+      shift
+      break
+      ;;
+    -*)
+      die "unknown option: $1  (try: oro help)"
+      ;;
+    *)
+      if [ -z "$SRC" ]; then
+        SRC=$1
+        shift
+      else
+        die "unexpected argument: $1"
+      fi
+      ;;
+  esac
+done
+
+if [ -z "$CMD" ]; then
+  if [ -z "$SRC" ]; then
+    usage
+    exit 0
+  fi
+  CMD=run
+fi
+
+case "$CMD" in
+  help) usage ;;
+  doctor) cmd_doctor ;;
+  run) cmd_run "${SRC:-.}" ;;
+  serve) cmd_serve "${SRC:-.}" ;;
+  vision) cmd_vision "${SRC:-.}" ;;
+  python) cmd_python "${SRC:-.}" ;;
+  deploy) cmd_deploy "${SRC:-.}" ;;
+  *) die "unknown command: $CMD" ;;
+esac

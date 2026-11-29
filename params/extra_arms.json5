@@ -1,0 +1,4 @@
+// HOOK for additional paired arms (e.g. points from a later note). Each entry is run by run_ledger.py against the same seeds and
+// paired with the ledger-on baseline. Loose syntax is fine: read through fixSyntax, numbers validated by the redstone torch.
+// Example (disabled):  {'name': 'X1', 'design': ['curcumin', 'Mn'], 'coupling_on': true, 'start': 1, 'stop': 121, 'seeds': 400},
+{ 'arms': [] }

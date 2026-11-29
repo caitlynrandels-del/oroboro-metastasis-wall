@@ -1,0 +1,10 @@
+// Niche state-history ledger ("state archive" framing, launcher/knowledge/state_archive_potato.md). Loose syntax on purpose:
+// read through fixSyntax, numeric values then validated by the redstone torch. ASSUMED, modest coupling; not from data.
+{
+ 'k_L': 0.03,      // max establishment-threshold shift (same size as the eco signal coupling k_col = 0.03)
+ 'H0': 1.0,        // half-saturation of the ledger score L -> h = L/(L+H0)
+ 'w_encounter': 1.0, // weight of prior sub-threshold encounters (failed colonisation, dormant cell cleared/recycled in the voxel)
+ 'w_repair': 0.5,    // weight of repair/heat history (inflammation shocks to the organ; sponge heat in the organ rim when sponge on)
+ 'w_arrival': 1.0,   // weight of arrival conditions (organ signal level at each earlier arrival, 0..1)
+ 'heat_gain': 0.05,  // repair units per month per unit sponge-rim heat
+}

@@ -1,0 +1,30 @@
+{
+  // PRIORITY paired arms. Each arm is base (params/predator.json5) + the overrides below. Ledger coupling ON, injected
+  // candidates OFF unless 'design' says otherwise, so the predator layer is read against the same ledger-on baseline.
+  "arms": [
+    {"name": "PRED",            "note": "homing predator, eats overt + dormant, replicates on contact"},
+    {"name": "PRED_OVERT_ONLY", "note": "hide control: suppresses overt colonies, never touches the dormant archive", "eat_dormant": 0.0},
+    {"name": "PRED_MACRO",      "note": "macrophage-like: ignores the don't-eat-me signal", "ignore_dont_eat_me": true},
+    {"name": "PRED_MICROBE",    "note": "tumour-core-colonising microbe-like: low-O2/low-pH voxels only", "core_only": true},
+    {"name": "PRED_ONCO",       "note": "oncolytic-virus-like: replicates in cells and bursts to neighbours", "burst": 0.35, "repl_gain": 1.6, "decay": 0.2, "dose": 20.0},
+    {"name": "PRED_ESCAPE",     "note": "loses selectivity mid-run", "escape_hazard": 0.02},
+    {"name": "PRED_RESIST",     "note": "target loss / heterogeneity", "resist_gain": 0.02},
+    {"name": "PRED_ESC_KS",     "note": "escape + kill switch on systemic cost", "escape_hazard": 0.02, "killswitch": true},
+    {"name": "PRED_CUBBY",      "note": "cubbies: predator contained to tumour voxels", "contain": true},
+    {"name": "PRED_ESC_CUBBY",  "note": "escape + containment", "escape_hazard": 0.02, "contain": true},
+    {"name": "PRED_LATE",       "note": "predator released at month 61 (timing x archive)", "start": 61},
+    {"name": "CARPET_GLOBAL",   "note": "global signal damping, nothing killed", "dose": 0.0, "damp": 0.6},
+    {"name": "CARPET_SELECT",   "note": "damping only near the tumour", "dose": 0.0, "damp": 0.6, "damp_selective": true},
+    {"name": "PRED_CARPET_GL",  "note": "predator under global damping (tradeoff test)", "damp": 0.6},
+    {"name": "PRED_CARPET_SEL", "note": "predator under selective damping", "damp": 0.6, "damp_selective": true},
+    {"name": "ALARM",           "note": "alarm cascade / overreaction, systemic cost", "dose": 0.0, "alarm_gain": 0.5},
+    {"name": "ALARM_CARPET",    "note": "cascade + damping", "dose": 0.0, "alarm_gain": 0.5, "damp": 0.6},
+    {"name": "ALARM_CUBBY",     "note": "cascade + containment cap", "dose": 0.0, "alarm_gain": 0.5, "contain": true, "alarm_cap": 1.0},
+    {"name": "PRED_DEATHSEED",  "note": "kills release seeding material", "deathseed_p": 0.15},
+    {"name": "PRED_AGGR_SEED",  "note": "aggressive killing + death-seeded spread", "kill_max": 0.85, "dose": 120.0, "deathseed_p": 0.15, "kill_inflam": 0.5},
+    {"name": "STARVE",          "note": "energy starvation (metabolic bottleneck)", "dose": 0.0, "starve": 0.5, "starve_col": 0.3},
+    {"name": "PHOTOTHERMAL",    "note": "locally triggered heat kill where the marker is present", "dose": 0.0, "heat_marker_thr": 0.5, "heat_kill_p": 0.4},
+    {"name": "DECOY",           "note": "tropism decoy: blocks/decoys the homing cues", "dose": 0.0, "decoy": 0.8, "decoy_homing": 0.5},
+    {"name": "PRED_DECOY",      "note": "predator + decoy (does the decoy blind the predator too?)", "decoy": 0.8, "decoy_homing": 0.5}
+  ]
+}

@@ -1,0 +1,7 @@
+
+===== 2026-11-28 16:09:56 MST python3 run_wall.py (cwd /workspace/oroboro-metastasis-wall/code)
+[W] seeds/type=1000 pairs=10000 P(overt) inj hw=0.0067 max coef hw=0.0160 t=945s
+[W] seeds/type=1500 pairs=15000 P(overt) inj hw=0.0055 max coef hw=0.0132 t=1352s
+[W] DONE stop=precision seeds/type=1500 pairs=15000 events=53298 recon_fail b/w=0/0 runtime=1354s
+[MAX] seeds/type=400 pairs=4000 P(overt) inj hw=0.0045 max coef hw=0.0013 t=313s
+[MAX] DONE stop=fixed seeds/type=400 pairs=4000 events=20000 recon_fail b/w=0/0 runtime=313s

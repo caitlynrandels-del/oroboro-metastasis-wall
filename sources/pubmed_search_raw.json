@@ -1,0 +1,836 @@
+{
+ "curcumin": [
+  {
+   "pmid": "40488304",
+   "pmc": "PMC12508688",
+   "title": "Herbal Medicine for Colorectal Cancer Treatment: Molecular Mechanisms and Clinical Applications.",
+   "journal": "Cell Prolif",
+   "year": "2025",
+   "authors": "Su Z"
+  },
+  {
+   "pmid": "40873588",
+   "pmc": "PMC12378638",
+   "title": "Tumor-associated macrophages in colon cancer immunotherapy: mechanisms, natural product interventions, and microenvironment remodeling.",
+   "journal": "Front Immunol",
+   "year": "2025",
+   "authors": "He Q"
+  },
+  {
+   "pmid": "26864554",
+   "pmc": "PMC4980238",
+   "title": "Phytochemicals for the Management of Melanoma.",
+   "journal": "Mini Rev Med Chem",
+   "year": "2016",
+   "authors": "Pal HC"
+  },
+  {
+   "pmid": "38672636",
+   "pmc": "PMC11048628",
+   "title": "The Role of Curcumin in Cancer: A Focus on the PI3K/Akt Pathway.",
+   "journal": "Cancers (Basel)",
+   "year": "2024",
+   "authors": "Zoi V"
+  },
+  {
+   "pmid": "36408249",
+   "pmc": "PMC9666876",
+   "title": "The therapeutic potential of natural products for treating pancreatic cancer.",
+   "journal": "Front Pharmacol",
+   "year": "2022",
+   "authors": "He X"
+  },
+  {
+   "pmid": "32256807",
+   "pmc": "PMC7074405",
+   "title": "The roles of curcumin in regulating the tumor immunosuppressive microenvironment.",
+   "journal": "Oncol Lett",
+   "year": "2020",
+   "authors": "Wang Y"
+  }
+ ],
+ "berberine": [
+  {
+   "pmid": "35889396",
+   "pmc": "PMC9316001",
+   "title": "Anticancer Effects and Mechanisms of Berberine from Medicinal Herbs: An Update Review.",
+   "journal": "Molecules",
+   "year": "2022",
+   "authors": "Xiong RG"
+  },
+  {
+   "pmid": "35127374",
+   "pmc": "PMC8799886",
+   "title": "Pure drug nano-assemblies: A facile carrier-free nanoplatform for efficient cancer therapy.",
+   "journal": "Acta Pharm Sin B",
+   "year": "2022",
+   "authors": "Fu S"
+  },
+  {
+   "pmid": "40980146",
+   "pmc": "PMC12447069",
+   "title": "Thyroid cancer: From molecular insights to therapy (Review).",
+   "journal": "Oncol Lett",
+   "year": "2025",
+   "authors": "Li Z"
+  },
+  {
+   "pmid": "40488304",
+   "pmc": "PMC12508688",
+   "title": "Herbal Medicine for Colorectal Cancer Treatment: Molecular Mechanisms and Clinical Applications.",
+   "journal": "Cell Prolif",
+   "year": "2025",
+   "authors": "Su Z"
+  },
+  {
+   "pmid": "40721907",
+   "pmc": "PMC12304396",
+   "title": "Therapeutic potential of natural compounds in targeting cancer stem cells: a promising approach for cancer treatment.",
+   "journal": "Discov Oncol",
+   "year": "2025",
+   "authors": "Debnath I"
+  },
+  {
+   "pmid": "36677797",
+   "pmc": "PMC9863744",
+   "title": "Novel Anti-Cancer Products Targeting AMPK: Natural Herbal Medicine against Breast Cancer.",
+   "journal": "Molecules",
+   "year": "2023",
+   "authors": "Peng B"
+  }
+ ],
+ "artemisinin": [
+  {
+   "pmid": "33613116",
+   "pmc": "PMC7893584",
+   "title": "Dihydroartemisinin: A Potential Natural Anticancer Drug.",
+   "journal": "Int J Biol Sci",
+   "year": "2021",
+   "authors": "Dai X"
+  },
+  {
+   "pmid": "40488304",
+   "pmc": "PMC12508688",
+   "title": "Herbal Medicine for Colorectal Cancer Treatment: Molecular Mechanisms and Clinical Applications.",
+   "journal": "Cell Prolif",
+   "year": "2025",
+   "authors": "Su Z"
+  },
+  {
+   "pmid": "40061692",
+   "pmc": "PMC11888663",
+   "title": "Unlocking the Therapeutic Benefits of Artemisia Annua: A Comprehensive Overview of its Medicinal Properties.",
+   "journal": "J Pharm Bioallied Sci",
+   "year": "2024",
+   "authors": "Swamikannu B"
+  },
+  {
+   "pmid": "34243757",
+   "pmc": "PMC8268363",
+   "title": "The mechanisms of action of Plasmodium infection against cancer.",
+   "journal": "Cell Commun Signal",
+   "year": "2021",
+   "authors": "Chen X"
+  },
+  {
+   "pmid": "39494324",
+   "pmc": "PMC11528459",
+   "title": "Recent Trends in anti-tumor mechanisms and molecular targets of celastrol.",
+   "journal": "Int J Biol Sci",
+   "year": "2024",
+   "authors": "Zhu Y"
+  },
+  {
+   "pmid": "29633188",
+   "pmc": "PMC6102173",
+   "title": "Antitumor Research on Artemisinin and Its Bioactive Derivatives.",
+   "journal": "Nat Prod Bioprospect",
+   "year": "2018",
+   "authors": "Zhang Y"
+  }
+ ],
+ "ginsenoside_Rg3": [
+  {
+   "pmid": "35148178",
+   "pmc": "PMC8836824",
+   "title": "Versatile ginsenoside Rg3 liposomes inhibit tumor metastasis by capturing circulating tumor cells and destroying metastatic niches.",
+   "journal": "Sci Adv",
+   "year": "2022",
+   "authors": "Xia J"
+  },
+  {
+   "pmid": "32733585",
+   "pmc": "PMC7369650",
+   "title": "Ginsenoside Rg3 Inhibits the Growth of Osteosarcoma and Attenuates Metastasis through the Wnt/\u03b2-Catenin and EMT Signaling Pathway.",
+   "journal": "Evid Based Complement Alternat Med",
+   "year": "2020",
+   "authors": "Mao X"
+  },
+  {
+   "pmid": "36012338",
+   "pmc": "PMC9409359",
+   "title": "Experimental Evidence for the Anti-Metastatic Action of Ginsenoside Rg3: A Systematic Review.",
+   "journal": "Int J Mol Sci",
+   "year": "2022",
+   "authors": "Oh HM"
+  },
+  {
+   "pmid": "38476209",
+   "pmc": "PMC10928969",
+   "title": "Unveiling the experimental proof of the anticancer potential of ginsenoside Rg3 (Review).",
+   "journal": "Oncol Lett",
+   "year": "2024",
+   "authors": "Liu Y"
+  },
+  {
+   "pmid": "30915362",
+   "pmc": "PMC6409072",
+   "title": "Ginsenoside Rg3 Inhibits Migration and Invasion of Nasopharyngeal Carcinoma Cells and Suppresses Epithelial Mesenchymal Transition.",
+   "journal": "Biomed Res Int",
+   "year": "2019",
+   "authors": "Wang D"
+  },
+  {
+   "pmid": "26636541",
+   "pmc": "PMC4811485",
+   "title": "Ginsenoside Rg3 inhibits epithelial-mesenchymal transition (EMT) and invasion of lung cancer by down-regulating FUT4.",
+   "journal": "Oncotarget",
+   "year": "2016",
+   "authors": "Tian L"
+  }
+ ],
+ "EGCG": [
+  {
+   "pmid": "21827739",
+   "pmc": "PMC4082721",
+   "title": "Green tea catechin, epigallocatechin-3-gallate (EGCG): mechanisms, perspectives and clinical applications.",
+   "journal": "Biochem Pharmacol",
+   "year": "2011",
+   "authors": "Singh BN"
+  },
+  {
+   "pmid": "36142616",
+   "pmc": "PMC9501439",
+   "title": "Green Tea Catechins: Nature's Way of Preventing and Treating Cancer.",
+   "journal": "Int J Mol Sci",
+   "year": "2022",
+   "authors": "Farhan M"
+  },
+  {
+   "pmid": "30213130",
+   "pmc": "PMC6225117",
+   "title": "Suppressive Effects of EGCG on Cervical Cancer.",
+   "journal": "Molecules",
+   "year": "2018",
+   "authors": "Wang YQ"
+  },
+  {
+   "pmid": "37546685",
+   "pmc": "PMC10398694",
+   "title": "Therapeutic Targeting of Regulated Signaling Pathways of Non-Small Cell Lung Carcinoma.",
+   "journal": "ACS Omega",
+   "year": "2023",
+   "authors": "Hasan GM"
+  },
+  {
+   "pmid": "40721907",
+   "pmc": "PMC12304396",
+   "title": "Therapeutic potential of natural compounds in targeting cancer stem cells: a promising approach for cancer treatment.",
+   "journal": "Discov Oncol",
+   "year": "2025",
+   "authors": "Debnath I"
+  },
+  {
+   "pmid": "32012744",
+   "pmc": "PMC7072640",
+   "title": "Anti-Angiogenic Effects of Phytochemicals on miRNA Regulating Breast Cancer Progression.",
+   "journal": "Biomolecules",
+   "year": "2020",
+   "authors": "Varghese E"
+  }
+ ],
+ "resveratrol": [
+  {
+   "pmid": "40488304",
+   "pmc": "PMC12508688",
+   "title": "Herbal Medicine for Colorectal Cancer Treatment: Molecular Mechanisms and Clinical Applications.",
+   "journal": "Cell Prolif",
+   "year": "2025",
+   "authors": "Su Z"
+  },
+  {
+   "pmid": "26864554",
+   "pmc": "PMC4980238",
+   "title": "Phytochemicals for the Management of Melanoma.",
+   "journal": "Mini Rev Med Chem",
+   "year": "2016",
+   "authors": "Pal HC"
+  },
+  {
+   "pmid": "41301459",
+   "pmc": "PMC12650386",
+   "title": "Advances in Understanding Renin-Angiotensin System-Mediated Anti-Tumor Activity of Natural Polyphenols.",
+   "journal": "Biomolecules",
+   "year": "2025",
+   "authors": "Wu X"
+  },
+  {
+   "pmid": "34359854",
+   "pmc": "PMC8307885",
+   "title": "Nano-Strategies Targeting the Integrin \u03b1v\u03b23 Network for Cancer Therapy.",
+   "journal": "Cells",
+   "year": "2021",
+   "authors": "Cheng TM"
+  },
+  {
+   "pmid": "37507626",
+   "pmc": "PMC11016130",
+   "title": "Resveratrol as sensitizer in colorectal cancer plasticity.",
+   "journal": "Cancer Metastasis Rev",
+   "year": "2024",
+   "authors": "Brockmueller A"
+  },
+  {
+   "pmid": "36263432",
+   "pmc": "PMC9574126",
+   "title": "Histone deacetylases modulate resistance to the therapy in lung cancer.",
+   "journal": "Front Genet",
+   "year": "2022",
+   "authors": "Contreras-Sanz\u00f3n E"
+  }
+ ],
+ "baicalin": [
+  {
+   "pmid": "34857023",
+   "pmc": "PMC8638166",
+   "title": "Traditional Chinese Medicine for adjuvant treatment of breast cancer: Taohong Siwu Decoction.",
+   "journal": "Chin Med",
+   "year": "2021",
+   "authors": "Jiang H"
+  },
+  {
+   "pmid": "37910338",
+   "pmc": "PMC10620365",
+   "title": "Molecular pathogenesis, mechanism and therapy of Cav1 in prostate cancer.",
+   "journal": "Discov Oncol",
+   "year": "2023",
+   "authors": "Bian Q"
+  },
+  {
+   "pmid": "31100782",
+   "pmc": "PMC6566427",
+   "title": "Molecular Targets of Genistein and Its Related Flavonoids to Exert Anticancer Effects.",
+   "journal": "Int J Mol Sci",
+   "year": "2019",
+   "authors": "Chae HS"
+  },
+  {
+   "pmid": "38948180",
+   "pmc": "PMC11210699",
+   "title": "Potential therapeutic effects of baicalin and baicalein.",
+   "journal": "Avicenna J Phytomed",
+   "year": "2024",
+   "authors": "Sabry K"
+  },
+  {
+   "pmid": "38375035",
+   "pmc": "PMC10875017",
+   "title": "Multiple roles of baicalin and baicalein in the regulation of colorectal cancer.",
+   "journal": "Front Pharmacol",
+   "year": "2024",
+   "authors": "Wang J"
+  },
+  {
+   "pmid": "40678709",
+   "pmc": "PMC12264831",
+   "title": "Chinese medicine monomers for hepatocellular carcinoma: New ideas related to autophagy.",
+   "journal": "World J Gastroenterol",
+   "year": "2025",
+   "authors": "Zheng SH"
+  }
+ ],
+ "triptolide": [
+  {
+   "pmid": "36408249",
+   "pmc": "PMC9666876",
+   "title": "The therapeutic potential of natural products for treating pancreatic cancer.",
+   "journal": "Front Pharmacol",
+   "year": "2022",
+   "authors": "He X"
+  },
+  {
+   "pmid": "28137215",
+   "pmc": "PMC5630517",
+   "title": "Targeting Cancer Stem Cells for Chemoprevention of Pancreatic Cancer.",
+   "journal": "Curr Med Chem",
+   "year": "2018",
+   "authors": "Subramaniam D"
+  },
+  {
+   "pmid": "27609747",
+   "pmc": "PMC5565737",
+   "title": "Targeting cancer stem cells and signaling pathways by phytochemicals: Novel approach for breast cancer therapy.",
+   "journal": "Semin Cancer Biol",
+   "year": "2016",
+   "authors": "Dandawate PR"
+  },
+  {
+   "pmid": "26298168",
+   "pmc": "PMC4630145",
+   "title": "Triptolide Inhibits Lung Cancer Cell Migration, Invasion, and Metastasis.",
+   "journal": "Ann Thorac Surg",
+   "year": "2015",
+   "authors": "Reno TA"
+  },
+  {
+   "pmid": "41264094",
+   "pmc": "PMC12698833",
+   "title": "A Tumor-homing nanoplatform for the co-delivery of triptolide and siRNA-A4B2 conspicuously overcomes peritoneum metastasis of ovarian cancer.",
+   "journal": "Cell Oncol (Dordr)",
+   "year": "2025",
+   "authors": "Ding C"
+  },
+  {
+   "pmid": "33893396",
+   "pmc": "PMC8379262",
+   "title": "Triptolide suppresses the growth and metastasis of non-small cell lung cancer by inhibiting \u03b2-catenin-mediated epithelial-mesenchymal transition.",
+   "journal": "Acta Pharmacol Sin",
+   "year": "2021",
+   "authors": "Deng QD"
+  }
+ ],
+ "astragalus_polysaccharide": [
+  {
+   "pmid": "36144560",
+   "pmc": "PMC9501385",
+   "title": "Research Progress on the Mechanisms of Polysaccharides against Gastric Cancer.",
+   "journal": "Molecules",
+   "year": "2022",
+   "authors": "Chen L"
+  },
+  {
+   "pmid": "41070602",
+   "pmc": "PMC12522034",
+   "title": "Astragalus polysaccharide as a potential antitumor immunomodulatory drug (Review).",
+   "journal": "Mol Med Rep",
+   "year": "2025",
+   "authors": "Qin ZT"
+  },
+  {
+   "pmid": "38794206",
+   "pmc": "PMC11124422",
+   "title": "Anticancer Mechanism of Astragalus Polysaccharide and Its Application in Cancer Immunotherapy.",
+   "journal": "Pharmaceuticals (Basel)",
+   "year": "2024",
+   "authors": "He Z"
+  },
+  {
+   "pmid": "32265719",
+   "pmc": "PMC7105737",
+   "title": "A Review of the Pharmacological Action of Astragalus Polysaccharide.",
+   "journal": "Front Pharmacol",
+   "year": "2020",
+   "authors": "Zheng Y"
+  },
+  {
+   "pmid": "37741920",
+   "pmc": "PMC10517906",
+   "title": "Synergist for antitumor therapy: Astragalus polysaccharides acting on immune microenvironment.",
+   "journal": "Discov Oncol",
+   "year": "2023",
+   "authors": "Xu Q"
+  },
+  {
+   "pmid": "34729298",
+   "pmc": "PMC8546663",
+   "title": "Application of immune checkpoint targets in the anti-tumor novel drugs and traditional Chinese medicine development.",
+   "journal": "Acta Pharm Sin B",
+   "year": "2021",
+   "authors": "Wang Y"
+  }
+ ],
+ "mistletoe": [
+  {
+   "pmid": "31118962",
+   "pmc": "PMC6500636",
+   "title": "Mistletoe and Immunomodulation: Insights and Implications for Anticancer Therapies.",
+   "journal": "Evid Based Complement Alternat Med",
+   "year": "2019",
+   "authors": "Oei SL"
+  },
+  {
+   "pmid": "40864825",
+   "pmc": "PMC12384309",
+   "title": "Mistletoe in Cancer Cell Biology: Recent Advances.",
+   "journal": "Curr Issues Mol Biol",
+   "year": "2025",
+   "authors": "Hong CE"
+  },
+  {
+   "pmid": "38234984",
+   "pmc": "PMC10793657",
+   "title": "Viscum album (mistletoe) extract for dogs with cancer?",
+   "journal": "Front Vet Sci",
+   "year": "2023",
+   "authors": "Klingemann H"
+  },
+  {
+   "pmid": "21871125",
+   "pmc": "PMC3180269",
+   "title": "Safety of higher dosages of Viscum album L. in animals and humans--systematic review of immune changes and safety parameters.",
+   "journal": "BMC Complement Altern Med",
+   "year": "2011",
+   "authors": "Kienle GS"
+  },
+  {
+   "pmid": "37050086",
+   "pmc": "PMC10096603",
+   "title": "The Anti-Inflammatory Activity of Viscum album.",
+   "journal": "Plants (Basel)",
+   "year": "2023",
+   "authors": "Nicoletti M"
+  },
+  {
+   "pmid": "38194216",
+   "pmc": "PMC10890979",
+   "title": "Integrative Oncology Approaches to Supporting Immune Checkpoint Inhibitor Treatment of Solid Tumours.",
+   "journal": "Curr Oncol Rep",
+   "year": "2024",
+   "authors": "Fuller-Shavel N"
+  }
+ ],
+ "Fe": [
+  {
+   "pmid": "18835072",
+   "pmc": "PMC2717717",
+   "title": "Ferritin for the clinician.",
+   "journal": "Blood Rev",
+   "year": "2009",
+   "authors": "Knovich MA"
+  },
+  {
+   "pmid": "28985560",
+   "pmc": "PMC5685180",
+   "title": "Ferroptosis: A Regulated Cell Death Nexus Linking Metabolism, Redox Biology, and Disease.",
+   "journal": "Cell",
+   "year": "2017",
+   "authors": "Stockwell BR"
+  },
+  {
+   "pmid": "23594855",
+   "pmc": "PMC4036554",
+   "title": "Iron and cancer: more ore to be mined.",
+   "journal": "Nat Rev Cancer",
+   "year": "2013",
+   "authors": "Torti SV"
+  },
+  {
+   "pmid": "30130469",
+   "pmc": "PMC8118195",
+   "title": "Iron and Cancer.",
+   "journal": "Annu Rev Nutr",
+   "year": "2018",
+   "authors": "Torti SV"
+  },
+  {
+   "pmid": "40603797",
+   "pmc": "PMC13005224",
+   "title": "Iron and Cancer.",
+   "journal": "Adv Exp Med Biol",
+   "year": "2025",
+   "authors": "Torti SV"
+  },
+  {
+   "pmid": "21363917",
+   "pmc": "PMC3079335",
+   "title": "Ironing out cancer.",
+   "journal": "Cancer Res",
+   "year": "2011",
+   "authors": "Torti SV"
+  }
+ ],
+ "Cu": [
+  {
+   "pmid": "38139406",
+   "pmc": "PMC10743751",
+   "title": "Copper in Gynecological Diseases.",
+   "journal": "Int J Mol Sci",
+   "year": "2023",
+   "authors": "Conforti RA"
+  },
+  {
+   "pmid": "33210018",
+   "pmc": "PMC7647998",
+   "title": "Biological applications of copper-containing materials.",
+   "journal": "Bioact Mater",
+   "year": "2021",
+   "authors": "Wang P"
+  },
+  {
+   "pmid": "33173728",
+   "pmc": "PMC7610332",
+   "title": "The Coppery Age: Copper (Cu)-Involved Nanotheranostics.",
+   "journal": "Adv Sci (Weinh)",
+   "year": "2020",
+   "authors": "Dong C"
+  },
+  {
+   "pmid": "38023234",
+   "pmc": "PMC10662309",
+   "title": "Cuproptosis: emerging biomarkers and potential therapeutics in cancers.",
+   "journal": "Front Oncol",
+   "year": "2023",
+   "authors": "Wang M"
+  },
+  {
+   "pmid": "36776284",
+   "pmc": "PMC9910083",
+   "title": "COMMD proteins function and their regulating roles in tumors.",
+   "journal": "Front Oncol",
+   "year": "2023",
+   "authors": "You G"
+  },
+  {
+   "pmid": "35464672",
+   "pmc": "PMC8976861",
+   "title": "Recent Advances in Cancer Imaging with (64)CuCl(2) PET/CT.",
+   "journal": "Nucl Med Mol Imaging",
+   "year": "2022",
+   "authors": "Peng F"
+  }
+ ],
+ "Zn": [
+  {
+   "pmid": "30547302",
+   "pmc": "PMC6380979",
+   "title": "The Role of Vitamins and Minerals in Hair Loss: A Review.",
+   "journal": "Dermatol Ther (Heidelb)",
+   "year": "2019",
+   "authors": "Almohanna HM"
+  },
+  {
+   "pmid": "32545596",
+   "pmc": "PMC7353203",
+   "title": "Thyroid-Gut-Axis: How Does the Microbiota Influence Thyroid Function?",
+   "journal": "Nutrients",
+   "year": "2020",
+   "authors": "Knezevic J"
+  },
+  {
+   "pmid": "29186856",
+   "pmc": "PMC5748737",
+   "title": "Zinc as a Gatekeeper of Immune Function.",
+   "journal": "Nutrients",
+   "year": "2017",
+   "authors": "Wessels I"
+  },
+  {
+   "pmid": "29743767",
+   "pmc": "PMC5930532",
+   "title": "Pressure Ulcer and Nutrition.",
+   "journal": "Indian J Crit Care Med",
+   "year": "2018",
+   "authors": "Saghaleini SH"
+  },
+  {
+   "pmid": "35470757",
+   "pmc": "PMC9809930",
+   "title": "Multifaceted roles of TAX1BP1 in autophagy.",
+   "journal": "Autophagy",
+   "year": "2023",
+   "authors": "White J"
+  },
+  {
+   "pmid": "38757687",
+   "pmc": "PMC11110705",
+   "title": "Host-microbiota interaction in intestinal stem cell homeostasis.",
+   "journal": "Gut Microbes",
+   "year": "2024",
+   "authors": "Wu H"
+  }
+ ],
+ "Se": [
+  {
+   "pmid": "37238669",
+   "pmc": "PMC10216560",
+   "title": "Selenium and Selenoproteins in Health.",
+   "journal": "Biomolecules",
+   "year": "2023",
+   "authors": "Zhang F"
+  },
+  {
+   "pmid": "39795109",
+   "pmc": "PMC11721941",
+   "title": "Effects and Impact of Selenium on Human Health, A Review.",
+   "journal": "Molecules",
+   "year": "2024",
+   "authors": "Bai S"
+  },
+  {
+   "pmid": "39583421",
+   "pmc": "PMC11582387",
+   "title": "Selenium in Surgery.",
+   "journal": "Cureus",
+   "year": "2024",
+   "authors": "Alarfaj H"
+  },
+  {
+   "pmid": "37272058",
+   "pmc": "PMC10472888",
+   "title": "GPX4 in cell death, autophagy, and disease.",
+   "journal": "Autophagy",
+   "year": "2023",
+   "authors": "Xie Y"
+  },
+  {
+   "pmid": "30200430",
+   "pmc": "PMC6163284",
+   "title": "Selenium, Selenoproteins, and Immunity.",
+   "journal": "Nutrients",
+   "year": "2018",
+   "authors": "Avery JC"
+  },
+  {
+   "pmid": "36768955",
+   "pmc": "PMC9917223",
+   "title": "Biological Activity of Selenium and Its Impact on Human Health.",
+   "journal": "Int J Mol Sci",
+   "year": "2023",
+   "authors": "Genchi G"
+  }
+ ],
+ "Mg": [
+  {
+   "pmid": "35051368",
+   "pmc": "",
+   "title": "Magnesium sensing via LFA-1 regulates CD8(+) T\u00a0cell effector function.",
+   "journal": "Cell",
+   "year": "2022",
+   "authors": "L\u00f6tscher J"
+  },
+  {
+   "pmid": "37496287",
+   "pmc": "",
+   "title": "Magnesium enhances the graft-versus-tumor effect of donor lymphocytic infusion on hematologic malignancies.",
+   "journal": "Hematol Oncol",
+   "year": "2023",
+   "authors": "Wei Y"
+  },
+  {
+   "pmid": "3277059",
+   "pmc": "",
+   "title": "ICAM-1 a ligand for LFA-1-dependent adhesion of B, T and myeloid cells.",
+   "journal": "Nature",
+   "year": "1988",
+   "authors": "Makgoba MW"
+  },
+  {
+   "pmid": "35260350",
+   "pmc": "",
+   "title": "Magnesium for T cells: strong to the finish!",
+   "journal": "Trends Immunol",
+   "year": "2022",
+   "authors": "Vardhana S"
+  }
+ ],
+ "Ca": [
+  {
+   "pmid": "37399784",
+   "pmc": "",
+   "title": "STIM1 signals through NFAT1 independently of Orai1 and SOCE to regulate breast cancer cell migration.",
+   "journal": "Cell Calcium",
+   "year": "2023",
+   "authors": "Hammad AS"
+  },
+  {
+   "pmid": "19185847",
+   "pmc": "",
+   "title": "Orai1 and STIM1 are critical for breast tumor cell migration and metastasis.",
+   "journal": "Cancer Cell",
+   "year": "2009",
+   "authors": "Yang S"
+  },
+  {
+   "pmid": "25805497",
+   "pmc": "PMC4424336",
+   "title": "STIM1/ORAI1-mediated Ca2+ Influx Regulates Enolase-1 Exteriorization.",
+   "journal": "J Biol Chem",
+   "year": "2015",
+   "authors": "Didiasova M"
+  },
+  {
+   "pmid": "28145580",
+   "pmc": "",
+   "title": "sp(2) -Iminosugar \u03b1-glucosidase inhibitor 1-C-octyl-2-oxa-3-oxocastanospermine specifically affected breast cancer cell migration through Stim1, \u03b21-integrin, and FAK signaling pathways.",
+   "journal": "J Cell Physiol",
+   "year": "2017",
+   "authors": "Gueder N"
+  },
+  {
+   "pmid": "36625722",
+   "pmc": "PMC9988264",
+   "title": "EHD2 overexpression promotes tumorigenesis and metastasis in triple-negative breast cancer by regulating store-operated calcium entry.",
+   "journal": "Elife",
+   "year": "2023",
+   "authors": "Luan H"
+  },
+  {
+   "pmid": "26017146",
+   "pmc": "PMC4593768",
+   "title": "STIM and Orai proteins as novel targets for cancer therapy. A Review in the Theme: Cell and Molecular Processes in Cancer Metastasis.",
+   "journal": "Am J Physiol Cell Physiol",
+   "year": "2015",
+   "authors": "Vashisht A"
+  }
+ ],
+ "Mn": [
+  {
+   "pmid": "32839553",
+   "pmc": "PMC7785004",
+   "title": "Manganese is critical for antitumor immune responses via cGAS-STING and improves the efficacy of clinical immunotherapy.",
+   "journal": "Cell Res",
+   "year": "2020",
+   "authors": "Lv M"
+  },
+  {
+   "pmid": "42096576",
+   "pmc": "PMC13403147",
+   "title": "Intermetallic nanoassemblies potentiate systemic STING activation.",
+   "journal": "Science",
+   "year": "2026",
+   "authors": "Zhou X"
+  },
+  {
+   "pmid": "41389409",
+   "pmc": "",
+   "title": "An intermediate-crystalline phase manganese nanoadjuvant potently activates cGAS-STING signaling and antitumor immunity via immunometabolism normalization.",
+   "journal": "Biomaterials",
+   "year": "2026",
+   "authors": "Zou J"
+  },
+  {
+   "pmid": "39227944",
+   "pmc": "PMC11373498",
+   "title": "Tumor microenvironment-responsive manganese-based nano-modulator activate the cGAS-STING pathway to enhance innate immune system response.",
+   "journal": "J Nanobiotechnology",
+   "year": "2024",
+   "authors": "Liang X"
+  },
+  {
+   "pmid": "40103499",
+   "pmc": "",
+   "title": "Enhanced cGAS-STING Activation and Immune Response by LPDAM Platform-Based Lapachone-Chemical-Photothermal Synergistic Therapy for Colorectal Cancer.",
+   "journal": "Adv Healthc Mater",
+   "year": "2025",
+   "authors": "Pan X"
+  },
+  {
+   "pmid": "37061706",
+   "pmc": "PMC10105937",
+   "title": "Responsive manganese-based nanoplatform amplifying cGAS-STING activation for immunotherapy.",
+   "journal": "Biomater Res",
+   "year": "2023",
+   "authors": "He Q"
+  }
+ ]
+}

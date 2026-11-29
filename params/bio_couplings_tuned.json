@@ -1,0 +1,193 @@
+{
+ "values": {
+  "f_lung": 0.10448108702142296,
+  "f_liver": 0.19282025683597548,
+  "e_sin": 0.6231551704137545,
+  "e_bbb": 0.2719403394980776,
+  "r_lymph": 0.1287932826857247,
+  "r_perit": 0.37486901651668797,
+  "b_o2": 0.5246303025990793,
+  "g_imm": 0.9011805712864273,
+  "a_perm": 1.0555908370704077
+ },
+ "keys_meaning": {
+  "f_lung": "lung first-pass capture",
+  "f_liver": "liver first-pass capture (portal)",
+  "e_sin": "sinusoid extravasation x",
+  "e_bbb": "BBB extravasation x",
+  "r_lymph": "prostate lymphatic route share",
+  "r_perit": "colorectal transcoelomic share",
+  "b_o2": "wake ~ (pO2/40)^b",
+  "g_imm": "dormant clearance immune gain",
+  "a_perm": "arrival x permissiveness^a"
+ },
+ "fit": {
+  "arm": "C_OFF",
+  "train_seeds": [
+   100000,
+   100300
+  ],
+  "rescore_seeds": [
+   300000,
+   300300
+  ],
+  "optimizer": "24-pt LHS + compass search (step 0.6 -> 0.075, accept if loss drops > 0.15) + top-5 rescore on second seed set",
+  "loss_train": 8.909304200267531,
+  "holdout_seeds": [
+   200000,
+   201000
+  ],
+  "loss_holdout": 10.982976500550361,
+  "loss_holdout_init_guess": 14.626121384698525,
+  "loss_holdout_physiology_only_a_perm0": 9.585477953134722,
+  "z_holdout_physiology_only": {
+   "ever_dorm": 1.0422954303931995,
+   "p_dtc[ER+ Breast]": 2.066666666666667,
+   "inc[Prostate]": 2.000000000000001,
+   "tvd[Prostate]": 3.1596127247579524,
+   "ge2[Prostate]": -6.490561884321169,
+   "inc[ER+ Breast]": 1.639344262295082,
+   "tvd[ER+ Breast]": 2.663851569333123,
+   "ge2[ER+ Breast]": -4.279365079365077,
+   "inc[Lung]": 5.00983606557377,
+   "tvd[Lung]": 3.5291978126724524,
+   "ge2[Lung]": 1.2591877556300846,
+   "tvd[Melanoma]": 2.4631547124178073,
+   "ge2[Melanoma]": -0.41957026713123957,
+   "inc[Colorectal]": 1.309090909090909,
+   "tvd[Colorectal]": 3.6669920524313104,
+   "ge2[Colorectal]": -1.8055806483990766
+  },
+  "shares_holdout_physiology_only": {
+   "Prostate": {
+    "bone": 0.41333333333333333,
+    "lung": 0.18666666666666668,
+    "liver": 0.18666666666666668,
+    "lymph": 0.21333333333333335
+   },
+   "ER+ Breast": {
+    "bone": 0.2712100139082058,
+    "lung": 0.2267037552155772,
+    "liver": 0.39360222531293465,
+    "brain": 0.10848400556328233
+   },
+   "Lung": {
+    "lung": 0.3663151364764268,
+    "bone": 0.15818858560794044,
+    "liver": 0.27884615384615385,
+    "brain": 0.1966501240694789
+   },
+   "Melanoma": {
+    "lung": 0.2712871287128713,
+    "skin": 0.32574257425742575,
+    "liver": 0.22871287128712872,
+    "brain": 0.17425742574257425
+   },
+   "Colorectal": {
+    "liver": 0.4648493543758967,
+    "lung": 0.14155906264945003,
+    "bone": 0.046389287422285985,
+    "peritoneum": 0.3472022955523673
+   }
+  },
+  "z_holdout": {
+   "ever_dorm": 1.1433595578042097,
+   "p_dtc[ER+ Breast]": 1.9,
+   "inc[Prostate]": 3.600000000000001,
+   "tvd[Prostate]": 2.7661167897986028,
+   "ge2[Prostate]": -7.66141015194363,
+   "inc[ER+ Breast]": 1.7267759562841531,
+   "tvd[ER+ Breast]": 2.5964416361822407,
+   "ge2[ER+ Breast]": -4.188147223955082,
+   "inc[Lung]": 5.075409836065574,
+   "tvd[Lung]": 3.471301255837991,
+   "ge2[Lung]": 1.2938089721883972,
+   "tvd[Melanoma]": 2.0148225005558444,
+   "ge2[Melanoma]": -0.38327526132403866,
+   "inc[Colorectal]": 1.3272727272727274,
+   "tvd[Colorectal]": 3.8287693583156788,
+   "ge2[Colorectal]": -2.031429885743412
+  },
+  "tvd_first_holdout": {
+   "Prostate": 0.27516920991827315,
+   "ER+ Breast": 0.2857507244010938,
+   "Lung": 0.22621213424952746,
+   "Melanoma": 0.14613525064460975,
+   "Colorectal": 0.2025995798158956
+  },
+  "tvd_first_holdout_init": {
+   "Prostate": 0.35978720090337424,
+   "ER+ Breast": 0.3883525987866864,
+   "Lung": 0.29488237735782696,
+   "Melanoma": 0.29735843953058044,
+   "Colorectal": 0.03473379147577412
+  },
+  "shares_holdout": {
+   "Prostate": {
+    "bone": 0.45121951219512196,
+    "lung": 0.15853658536585366,
+    "liver": 0.1951219512195122,
+    "lymph": 0.1951219512195122
+   },
+   "ER+ Breast": {
+    "bone": 0.2849462365591398,
+    "lung": 0.21236559139784947,
+    "liver": 0.40456989247311825,
+    "brain": 0.09811827956989247
+   },
+   "Lung": {
+    "lung": 0.39724349157733535,
+    "bone": 0.1672281776416539,
+    "liver": 0.2450229709035222,
+    "brain": 0.1905053598774885
+   },
+   "Melanoma": {
+    "lung": 0.2961165048543689,
+    "skin": 0.312621359223301,
+    "liver": 0.21941747572815534,
+    "brain": 0.17184466019417477
+   },
+   "Colorectal": {
+    "liver": 0.4894613583138173,
+    "lung": 0.1414519906323185,
+    "bone": 0.03840749414519906,
+    "peritoneum": 0.3306791569086651
+   }
+  },
+  "first_share_holdout": {
+   "Prostate": {
+    "bone": 0.46774193548387094,
+    "lung": 0.16129032258064516,
+    "liver": 0.20967741935483872,
+    "lymph": 0.16129032258064516
+   },
+   "ER+ Breast": {
+    "bone": 0.31004366812227074,
+    "lung": 0.17467248908296942,
+    "liver": 0.4017467248908297,
+    "brain": 0.11353711790393013
+   },
+   "Lung": {
+    "lung": 0.45038167938931295,
+    "bone": 0.17048346055979643,
+    "liver": 0.2340966921119593,
+    "brain": 0.1450381679389313
+   },
+   "Melanoma": {
+    "lung": 0.24041811846689895,
+    "skin": 0.3205574912891986,
+    "liver": 0.23693379790940766,
+    "brain": 0.20209059233449478
+   },
+   "Colorectal": {
+    "liver": 0.44108761329305135,
+    "lung": 0.13897280966767372,
+    "bone": 0.03323262839879154,
+    "peritoneum": 0.3867069486404834
+   }
+  },
+  "n_evals": 145,
+  "runtime_s": 2519
+ },
+ "note": "free coupling strengths, NOT measurements; tuned by tune_bio.py (speculative modeling)"
+}

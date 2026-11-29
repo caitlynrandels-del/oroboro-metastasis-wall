@@ -1,0 +1,4 @@
+
+===== 2026-11-28 16:57:31 MST python3 review_pass.py (cwd /workspace/oroboro-metastasis-wall/code)
+PASS v4 calibrated parameters pass the torch unchanged 
+PASS completed arm W reproduces with current code (20 random pairs) 0/20

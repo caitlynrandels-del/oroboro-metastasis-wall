@@ -1,0 +1,930 @@
+1. Oncol Lett. 2020 Apr;19(4):3059-3070. doi: 10.3892/ol.2020.11437. Epub 2020
+Mar  3.
+
+The roles of curcumin in regulating the tumor immunosuppressive 
+microenvironment.
+
+Wang Y(1), Lu J(1), Jiang B(1), Guo J(1).
+
+Author information:
+(1)Department of General Surgery, Peking Union Medical College Hospital, Chinese 
+Academy of Medical Sciences and Peking Union Medical College, Beijing 100730, 
+P.R. China.
+
+Cancer is a harmful threat to human health. In addition to surgery, a variety of 
+anticancer drugs are increasingly used in cancer therapy; however, despite the 
+developments in multimodality treatment, the morbidity and mortality of patients 
+with cancer patients are on the increase. The tumor-specific immunosuppressive 
+microenvironment serves an important function in tumor tolerance and escape from 
+immune surveillance leading to tumor progression. Therefore, identifying new 
+drugs or foods that can enhance the tumor immune response is critical to develop 
+improved cancer prevention methods and treatment. Curcumin, a polyphenolic 
+compound extracted from ginger, has been shown to effectively inhibit tumor 
+growth, proliferation, invasion, metastasis and angiogenesis in a variety of 
+tumors. Recent studies have also indicated that curcumin can modulate the tumor 
+immune response and remodel the tumor immunosuppressive microenvironment, 
+indicating its potential in the immunotherapy of cancer. In this review, a brief 
+introduction to the effects of curcumin on the tumor immune response and tumor 
+immune microenvironment is provided and recent clinical trials investigating the 
+potential of curcumin in cancer therapy are discussed.
+
+Copyright: © Wang et al.
+
+DOI: 10.3892/ol.2020.11437
+PMCID: PMC7074405
+PMID: 32256807
+
+
+2. Cancers (Basel). 2024 Apr 18;16(8):1554. doi: 10.3390/cancers16081554.
+
+The Role of Curcumin in Cancer: A Focus on the PI3K/Akt Pathway.
+
+Zoi V(1), Kyritsis AP(1), Galani V(2), Lazari D(3), Sioka C(1), Voulgaris 
+S(1)(4), Alexiou GA(1)(4).
+
+Author information:
+(1)Neurosurgical Institute, University of Ioannina, 45500 Ioannina, Greece.
+(2)Department of Anatomy Histology-Embryology, School of Medicine, University of 
+Ioannina, 45500 Ioannina, Greece.
+(3)Laboratory of Pharmacognosy, Faculty of Health Sciences, School of Pharmacy, 
+Aristotle University of Thessaloniki, 54124 Thessaloniki, Greece.
+(4)Department of Neurosurgery, University of Ioannina, 45500 Ioannina, Greece.
+
+Cancer is a life-threatening disease and one of the leading causes of death 
+worldwide. Despite significant advancements in therapeutic options, most 
+available anti-cancer agents have limited efficacy. In this context, natural 
+compounds with diverse chemical structures have been investigated for their 
+multimodal anti-cancer properties. Curcumin is a polyphenol isolated from the 
+rhizomes of Curcuma longa and has been widely studied for its anti-inflammatory, 
+anti-oxidant, and anti-cancer effects. Curcumin acts on the regulation of 
+different aspects of cancer development, including initiation, metastasis, 
+angiogenesis, and progression. The phosphatidylinositol-3-kinase (PI3K)/protein 
+kinase B (AKT) pathway is a key target in cancer therapy, since it is implicated 
+in initiation, proliferation, and cancer cell survival. Curcumin has been found 
+to inhibit the PI3K/Akt pathway in tumor cells, primarily via the regulation of 
+different key mediators, including growth factors, protein kinases, and 
+cytokines. This review presents the therapeutic potential of curcumin in 
+different malignancies, such as glioblastoma, prostate and breast cancer, and 
+head and neck cancers, through the targeting of the PI3K/Akt signaling pathway.
+
+DOI: 10.3390/cancers16081554
+PMCID: PMC11048628
+PMID: 38672636
+
+Conflict of interest statement: The authors declare no conflicts of interest.
+
+
+3. Molecules. 2022 Jul 15;27(14):4523. doi: 10.3390/molecules27144523.
+
+Anticancer Effects and Mechanisms of Berberine from Medicinal Herbs: An Update 
+Review.
+
+Xiong RG(1), Huang SY(1), Wu SX(1), Zhou DD(1), Yang ZJ(1), Saimaiti A(1), Zhao 
+CN(2), Shang A(3), Zhang YJ(4), Gan RY(5), Li HB(1).
+
+Author information:
+(1)Guangdong Provincial Key Laboratory of Food, Nutrition and Health, Department 
+of Nutrition, School of Public Health, Sun Yat-sen University, Guangzhou 510080, 
+China.
+(2)Department of Clinical Oncology, Li Ka Shing Faculty of Medicine, The 
+University of Hong Kong, Hong Kong 999077, China.
+(3)School of Chinese Medicine, Li Ka Shing Faculty of Medicine, The University 
+of Hong Kong, Hong Kong 999077, China.
+(4)Department of Thyroid and Breast Surgery, The First Affiliated Hospital of 
+Sun Yat-sen University, Guangzhou 510080, China.
+(5)Research Center for Plants and Human Health, Institute of Urban Agriculture, 
+Chinese Academy of Agricultural Sciences, National Agricultural Science & 
+Technology Center, Chengdu 610213, China.
+
+Cancer has been a serious public health problem. Berberine is a famous natural 
+compound from medicinal herbs and shows many bioactivities, such as antioxidant, 
+anti-inflammatory, antidiabetic, anti-obesity, and antimicrobial activities. In 
+addition, berberine shows anticancer effects on a variety of cancers, such as 
+breast, lung, gastric, liver, colorectal, ovarian, cervical, and prostate 
+cancers. The underlying mechanisms of action include inhibiting cancer cell 
+proliferation, suppressing metastasis, inducing apoptosis, activating autophagy, 
+regulating gut microbiota, and improving the effects of anticancer drugs. This 
+paper summarizes effectiveness and mechanisms of berberine on different cancers 
+and highlights the mechanisms of action. In addition, the nanotechnologies to 
+improve bioavailability of berberine are included. Moreover, the side effects of 
+berberine are also discussed. This paper is helpful for the prevention and 
+treatment of cancers using berberine.
+
+DOI: 10.3390/molecules27144523
+PMCID: PMC9316001
+PMID: 35889396 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.
+
+
+4. Int J Biol Sci. 2021 Jan 16;17(2):603-622. doi: 10.7150/ijbs.50364.
+eCollection  2021.
+
+Dihydroartemisinin: A Potential Natural Anticancer Drug.
+
+Dai X(1), Zhang X(1)(2)(3), Chen W(1)(2), Chen Y(1), Zhang Q(1), Mo S(1)(2), Lu 
+J(1)(2)(3).
+
+Author information:
+(1)Department of Pathophysiology, School of Basic Medical Sciences, Zhengzhou 
+University, Zhengzhou, Henan Province 450001, PR China.
+(2)Collaborative Innovation Center of Henan Province for Cancer Chemoprevention, 
+Zhengzhou University, Zhengzhou, Henan Province 450001, PR China.
+(3)State Key Laboratory of Esophageal Cancer Prevention & Treatment, Zhengzhou 
+University, Zhengzhou, Henan Province 450052, PR China.
+
+Dihydroartemisinin (DHA) is an active metabolite of artemisinin and its 
+derivatives (ARTs), and it is an effective clinical drug widely used to treat 
+malaria. Recently, the anticancer activity of DHA has attracted increasing 
+attention. Nevertheless, there is no systematic summary on the anticancer 
+effects of DHA. Notably, studies have shown that DHA exerts anticancer effects 
+through various molecular mechanisms, such as inhibiting proliferation, inducing 
+apoptosis, inhibiting tumor metastasis and angiogenesis, promoting immune 
+function, inducing autophagy and endoplasmic reticulum (ER) stress. In this 
+review, we comprehensively summarized the latest progress regarding the 
+anticancer activities of DHA in cancer. Importantly, the underlying anticancer 
+molecular mechanisms and pharmacological effects of DHA in vitro and in vivo are 
+the focus of our attention. Interestingly, new methods to improve the solubility 
+and bioavailability of DHA are discussed, which greatly enhance its anticancer 
+efficacy. Remarkably, DHA has synergistic anti-tumor effects with a variety of 
+clinical drugs, and preclinical and clinical studies provide stronger evidence 
+of its anticancer potential. Moreover, this article also gives suggestions for 
+further research on the anticancer effects of DHA. Thus, we hope to provide a 
+strong theoretical support for DHA as an anticancer drug.
+
+© The author(s).
+
+DOI: 10.7150/ijbs.50364
+PMCID: PMC7893584
+PMID: 33613116 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing Interests: The authors have declared 
+that no competing interest exists.
+
+
+5. Int J Mol Sci. 2022 Aug 13;23(16):9077. doi: 10.3390/ijms23169077.
+
+Experimental Evidence for the Anti-Metastatic Action of Ginsenoside Rg3: A 
+Systematic Review.
+
+Oh HM(1), Cho CK(1)(2), Son CG(1)(3).
+
+Author information:
+(1)College of Korean Medicine, Daejeon University, Daejeon 35235, Korea.
+(2)East-West Cancer Center, Daejeon Korean Medicine Hospital of Daejeon 
+University, Daejeon 35235, Korea.
+(3)Liver and Immunology Research Center, Daejeon Korean Medicine Hospital of 
+Daejeon University, Daejeon 35235, Korea.
+
+Cancer metastasis is the leading cause of death in cancer patients. Due to the 
+limitations of conventional cancer treatment, such as chemotherapy, there is a 
+need for novel therapeutics to prevent metastasis. Ginsenoside Rg3, a major 
+active component of Panax ginseng C.A. Meyer, inhibits tumor growth and has the 
+potential to prevent tumor metastasis. Herein, we systematically reviewed the 
+anti-metastatic effects of Rg3 from experimental studies. We searched for 
+articles in three research databases, MEDLINE (PubMed), EMBASE, and the Cochrane 
+Central Register of Controlled Trials (CENTRAL) through March 2022. In total, 14 
+studies (eight animal and six in vitro) provide data on the anti-metastatic 
+effects of Rg3 and the relevant mechanisms. The major anti-metastatic mechanisms 
+of Rg3 involve cancer stemness, epithelial mesenchymal transition (EMT) 
+behavior, and angiogenesis. Taken together, Rg3 would be one of the herbal 
+resources in anti-metastatic drug developments through further well-designed 
+investigations and clinical studies. Our review provides valuable reference data 
+for Rg3-derived studies targeting tumor metastasis.
+
+DOI: 10.3390/ijms23169077
+PMCID: PMC9409359
+PMID: 36012338 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare that the research was 
+conducted in the absence of any commercial or financial relationships that could 
+be construed as a potential conflict of interest.
+
+
+6. Sci Adv. 2022 Feb 11;8(6):eabj1262. doi: 10.1126/sciadv.abj1262. Epub 2022 Feb
+ 11.
+
+Versatile ginsenoside Rg3 liposomes inhibit tumor metastasis by capturing 
+circulating tumor cells and destroying metastatic niches.
+
+Xia J(1), Ma S(2)(3), Zhu X(4), Chen C(1), Zhang R(1), Cao Z(1), Chen X(1), 
+Zhang L(1), Zhu Y(1), Zhang S(1), Li S(1), Gu G(1), Wei X(4), Yu K(2), Wang 
+J(1)(5).
+
+Author information:
+(1)Department of Pharmaceutics, School of Pharmacy, Fudan University and Key 
+Laboratory of Smart Drug Delivery, Ministry of Education, Shanghai 201203, 
+China.
+(2)Drug Discovery and Design Center, State Key Laboratory of Drug Research, 
+Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai 
+201203, China.
+(3)Key Laboratory of Molecular Biophysics of the Ministry of Education, College 
+of Life Science and Technology, Huazhong University of Science and Technology, 
+Wuhan 430071, China.
+(4)State Key Laboratory of Oncogenes and Related Genes, Shanghai Cancer 
+Institute, Med-X Research Institute and School of Biomedical Engineering, 
+Shanghai Jiao Tong University, Shanghai 200030, China.
+(5)Institutes of Integrative Medicine, Fudan University, Shanghai 201203, China.
+
+Limited circulating tumor cells (CTCs) capturing efficiency and lack of 
+regulation capability on CTC-supportive metastatic niches (MNs) are two main 
+obstacles hampering the clinical translation of conventional liposomes for the 
+treatment of metastatic breast cancers. Traditional delivery strategies, such as 
+ligand modification and immune modulator co-encapsulation for nanocarriers, are 
+inefficient and laborious. Here, a multifunctional Rg3 liposome loading with 
+docetaxel (Rg3-Lp/DTX) was developed, in which Rg3 was proved to intersperse in 
+the phospholipid bilayer and exposed its glycosyl on the liposome surface. 
+Therefore, it exhibited much higher CTC-capturing efficiency via interaction 
+with glucose transporter 1 (Glut1) overexpressed on CTCs. After reaching the 
+lungs with CTCs, Rg3 inhibited the formation of MNs by reversing the 
+immunosuppressive microenvironment. Together, Rg3-Lp/DTX exhibited excellent 
+metastasis inhibition capacity by CTC ("seeds") neutralization and MN ("soil") 
+inhibition. The strategy has great clinical translation prospects for 
+antimetastasis treatment with enhanced therapeutic efficacy and simple 
+preparation process.
+
+DOI: 10.1126/sciadv.abj1262
+PMCID: PMC8836824
+PMID: 35148178 [Indexed for MEDLINE]
+
+
+7. Biochem Pharmacol. 2011 Dec 15;82(12):1807-21. doi: 10.1016/j.bcp.2011.07.093.
+ Epub 2011 Jul 30.
+
+Green tea catechin, epigallocatechin-3-gallate (EGCG): mechanisms, perspectives 
+and clinical applications.
+
+Singh BN(1), Shankar S, Srivastava RK.
+
+Author information:
+(1)Department of Pharmacology, Toxicology and Therapeutics, and Medicine, The 
+University of Kansas Cancer Center, The University of Kansas Medical Center, 
+Kansas City, KS 66160, United States.
+
+An expanding body of preclinical evidence suggests EGCG, the major catechin 
+found in green tea (Camellia sinensis), has the potential to impact a variety of 
+human diseases. Apparently, EGCG functions as a powerful antioxidant, preventing 
+oxidative damage in healthy cells, but also as an antiangiogenic and antitumor 
+agent and as a modulator of tumor cell response to chemotherapy. Much of the 
+cancer chemopreventive properties of green tea are mediated by EGCG that induces 
+apoptosis and promotes cell growth arrest by altering the expression of cell 
+cycle regulatory proteins, activating killer caspases, and suppressing oncogenic 
+transcription factors and pluripotency maintain factors. In vitro studies have 
+demonstrated that EGCG blocks carcinogenesis by affecting a wide array of signal 
+transduction pathways including JAK/STAT, MAPK, PI3K/AKT, Wnt and Notch. EGCG 
+stimulates telomere fragmentation through inhibiting telomerase activity. 
+Various clinical studies have revealed that treatment by EGCG inhibits tumor 
+incidence and multiplicity in different organ sites such as liver, stomach, 
+skin, lung, mammary gland and colon. Recent work demonstrated that EGCG reduced 
+DNMTs, proteases, and DHFR activities, which would affect transcription of TSGs 
+and protein synthesis. EGCG has great potential in cancer prevention because of 
+its safety, low cost and bioavailability. In this review, we discuss its cancer 
+preventive properties and its mechanism of action at numerous points regulating 
+cancer cell growth, survival, angiogenesis and metastasis. Therefore, non-toxic 
+natural agent could be useful either alone or in combination with conventional 
+therapeutics for the prevention of tumor progression and/or treatment of human 
+malignancies.
+
+Copyright Â© 2011 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.bcp.2011.07.093
+PMCID: PMC4082721
+PMID: 21827739 [Indexed for MEDLINE]
+
+
+8. Cancer Metastasis Rev. 2024 Mar;43(1):55-85. doi: 10.1007/s10555-023-10126-x. 
+Epub 2023 Jul 29.
+
+Resveratrol as sensitizer in colorectal cancer plasticity.
+
+Brockmueller A(1), Sajeev A(2), Koklesova L(3), Samuel SM(4), Kubatka P(5), 
+Büsselberg D(4), Kunnumakkara AB(2), Shakibaei M(6).
+
+Author information:
+(1)Chair of Vegetative Anatomy, Institute of Anatomy, Faculty of Medicine, LMU 
+Munich, Pettenkoferstr. 11, D-80336, Munich, Germany.
+(2)Cancer Biology Laboratory, Department of Biosciences and Bioengineering, 
+Indian Institute of Technology (IIT) Guwahati, Guwahati, Assam, 781039, India.
+(3)Clinic of Gynecology and Obstetrics, Jessenius Faculty of Medicine, Comenius 
+University in Bratislava, Kollarova 2, 03601, Martin, Slovakia.
+(4)Department of Physiology and Biophysics, Weill Cornell Medicine-Qatar 
+(Medbay), Education City, Qatar Foundation, 24144, Doha, Qatar.
+(5)Department of Medical Biology, Jessenius Faculty of Medicine, Comenius 
+University in Bratislava, Mala Hora 4, 03601, Martin, Slovakia.
+(6)Chair of Vegetative Anatomy, Institute of Anatomy, Faculty of Medicine, LMU 
+Munich, Pettenkoferstr. 11, D-80336, Munich, Germany. 
+mehdi.shakibaei@med.uni-muenchen.de.
+
+Despite tremendous medical treatment successes, colorectal cancer (CRC) remains 
+a leading cause of cancer deaths worldwide. Chemotherapy as monotherapy can lead 
+to significant side effects and chemoresistance that can be linked to several 
+resistance-activating biological processes, including an increase in 
+inflammation, cellular plasticity, multidrug resistance (MDR), inhibition of the 
+sentinel gene p53, and apoptosis. As a consequence, tumor cells can escape the 
+effectiveness of chemotherapeutic agents. This underscores the need for 
+cross-target therapeutic approaches that are not only pharmacologically safe but 
+also modulate multiple potent signaling pathways and sensitize cancer cells to 
+overcome resistance to standard drugs. In recent years, scientists have been 
+searching for natural compounds that can be used as chemosensitizers in addition 
+to conventional medications for the synergistic treatment of CRC. Resveratrol, a 
+natural polyphenolic phytoalexin found in various fruits and vegetables such as 
+peanuts, berries, and red grapes, is one of the most effective natural 
+chemopreventive agents. Abundant in vitro and in vivo studies have shown that 
+resveratrol, in interaction with standard drugs, is an effective chemosensitizer 
+for CRC cells to chemotherapeutic agents and thus prevents drug resistance by 
+modulating multiple pathways, including transcription factors, 
+epithelial-to-mesenchymal transition-plasticity, proliferation, metastasis, 
+angiogenesis, cell cycle, and apoptosis. The ability of resveratrol to modify 
+multiple subcellular pathways that may suppress cancer cell plasticity and 
+reversal of chemoresistance are critical parameters for understanding its 
+anti-cancer effects. In this review, we focus on the chemosensitizing properties 
+of resveratrol in CRC and, thus, its potential importance as an additive to 
+ongoing treatments.
+
+© 2023. The Author(s).
+
+DOI: 10.1007/s10555-023-10126-x
+PMCID: PMC11016130
+PMID: 37507626 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no competing interests.
+
+
+9. Front Pharmacol. 2024 Feb 5;15:1264418. doi: 10.3389/fphar.2024.1264418. 
+eCollection 2024.
+
+Multiple roles of baicalin and baicalein in the regulation of colorectal cancer.
+
+Wang J(1), Wu Z(1), Peng J(1), You F(1)(2), Ren Y(3), Li X(1)(3), Xiao 
+C(1)(2)(3).
+
+Author information:
+(1)Hospital of Chengdu University of Traditional Chinese Medicine, Chengdu, 
+China.
+(2)Institute of Oncology, Chengdu University of Traditional Chinese Medicine, 
+Chengdu, China.
+(3)Oncology Teaching and Research Department of Chengdu University of 
+Traditional Chinese Medicine, Chengdu, China.
+
+The prevalence of colorectal cancer is increasing worldwide, and despite 
+advances in treatment, colorectal cancer (CRC) remains in the top three for 
+mortality due to several issues, including drug resistance and low efficiency. 
+There is increasing evidence that baicalin and baicalein, novel small molecule 
+inhibitor extracts of the Chinese herb Scutellaria baicalensis, have better 
+anti-colorectal cancer effects and are less likely to induce drug resistance in 
+cancer cells. The present review article explains the anti-proliferative 
+properties of baicalin and baicalein in the context of against CRC. 
+Additionally, it explores the underlying mechanisms by which these compounds 
+modulate diverse signaling pathways associated with apoptosis, cell 
+proliferation, tumor angiogenesis, invasion, metastasis, and tumor 
+microenvironment. Moreover, this review article highlights the inhibitory effect 
+of colorectal inflammatory-cancer transformation and the near-term therapeutic 
+strategy of using them as adjuvant agents in chemotherapy.
+
+Copyright © 2024 Wang, Wu, Peng, You, Ren, Li and Xiao.
+
+DOI: 10.3389/fphar.2024.1264418
+PMCID: PMC10875017
+PMID: 38375035
+
+Conflict of interest statement: The authors declare that the research was 
+conducted in the absence of any commercial or financial relationships that could 
+be construed as a potential conflict of interest.
+
+
+10. Ann Thorac Surg. 2015 Nov;100(5):1817-24; discussion 1824-5. doi: 
+10.1016/j.athoracsur.2015.05.074. Epub 2015 Aug 20.
+
+Triptolide Inhibits Lung Cancer Cell Migration, Invasion, and Metastasis.
+
+Reno TA(1), Kim JY(1), Raz DJ(2).
+
+Author information:
+(1)Division of Thoracic Surgery, City of Hope Medical Center, Duarte, 
+California.
+(2)Division of Thoracic Surgery, City of Hope Medical Center, Duarte, 
+California. Electronic address: draz@coh.org.
+
+BACKGROUND: Triptolide is an extract from Tripterygium wilfordii used in 
+traditional Chinese medicine to treat autoimmune disorders. Triptolide has 
+anticancer effects in vitro and is reported to impair cancer cell migration. We 
+studied whether triptolide inhibits lung cancer cell migration and metastasis.
+METHODS: We determined the microRNA expression profile of triptolide-treated 
+cells. We tested the effects of triptolide treatment on migration and invasion 
+of lung cancer cells by using Transwell filters coated with fibronectin and 
+Matrigel, respectively. Western blot analyses were used to compare expression of 
+proteins involved in cell migration before and after 10 nmol/L triptolide 
+treatment. Tail vein injections with H358 cells were performed. The mice were 
+treated with 1 mg/kg triptolide or vehicle by intraperitoneal injection three 
+times per week. Lung and liver metastases were compared at 9 weeks. Means of 
+groups were compared by using a t test.
+RESULTS: Triptolide altered the expression of microRNAs involved in cellular 
+movement and significantly decreased migration and invasion of lung cancer cells 
+from approximately 18 to 3 cells per field (p < 0.001). Triptolide decreases 
+focal adhesion kinase expression, which leads to impairment of downstream 
+signaling. Finally, triptolide-treated mice injected with lung cancer cells 
+significantly decreased metastatic colony formation in the lungs (p < 0.01).
+CONCLUSIONS: Triptolide decreases lung cancer cell migration and invasion in 
+vitro and inhibits metastatic tumor formation in mice. Triptolide suppresses 
+focal adhesion kinase, which causes deregulation of the migration machinery. 
+These results suggest that triptolide inhibits lung cancer metastasis and should 
+be investigated as a new lung cancer therapy.
+
+Copyright © 2015 The Society of Thoracic Surgeons. Published by Elsevier Inc. 
+All rights reserved.
+
+DOI: 10.1016/j.athoracsur.2015.05.074
+PMCID: PMC4630145
+PMID: 26298168 [Indexed for MEDLINE]
+
+
+11. Pharmaceuticals (Basel). 2024 May 15;17(5):636. doi: 10.3390/ph17050636.
+
+Anticancer Mechanism of Astragalus Polysaccharide and Its Application in Cancer 
+Immunotherapy.
+
+He Z(1), Liu X(1), Qin S(1), Yang Q(1), Na J(1), Xue Z(1), Zhong L(1)(2).
+
+Author information:
+(1)State Key Laboratory of Targeting Oncology, National Center for International 
+Research of Bio-Targeting Theranostics, Guangxi Key Laboratory of Bio-Targeting 
+Theranostics, Collaborative Innovation Center for Targeting Tumor Diagnosis and 
+Therapy, Guangxi Medical University, Nanning 530021, China.
+(2)School of Pharmacy, Guangxi Medical University, Nanning 530021, China.
+
+Astragalus polysaccharide (APS) derived from A. membranaceus plays a crucial 
+role in traditional Chinese medicine. These polysaccharides have shown antitumor 
+effects and are considered safe. Thus, they have become increasingly important 
+in cancer immunotherapy. APS can limit the spread of cancer by influencing 
+immune cells, promoting cell death, triggering cancer cell autophagy, and 
+impacting the tumor microenvironment. When used in combination with other 
+therapies, APS can enhance treatment outcomes and reduce toxicity and side 
+effects. APS combined with immune checkpoint inhibitors, relay cellular 
+immunotherapy, and cancer vaccines have broadened the application of cancer 
+immunotherapy and enhanced treatment effectiveness. By summarizing the research 
+on APS in cancer immunotherapy over the past two decades, this review elaborates 
+on the anticancer mechanism of APS and its use in cancer immunotherapy and 
+clinical trials. Considering the multiple roles of APS, this review emphasizes 
+the importance of using APS as an adjunct to cancer immunotherapy and compares 
+other polysaccharides with APS. This discussion provides insights into the 
+specific mechanism of action of APS, reveals the molecular targets of APS for 
+developing effective clinical strategies, and highlights the wide application of 
+APS in clinical cancer therapy in the future.
+
+DOI: 10.3390/ph17050636
+PMCID: PMC11124422
+PMID: 38794206
+
+Conflict of interest statement: The authors declare no conflicts of interest.
+
+
+12. Evid Based Complement Alternat Med. 2019 Apr 17;2019:5893017. doi: 
+10.1155/2019/5893017. eCollection 2019.
+
+Mistletoe and Immunomodulation: Insights and Implications for Anticancer 
+Therapies.
+
+Oei SL(1), Thronicke A(1), Schad F(1)(2).
+
+Author information:
+(1)Research Institute Havelhöhe, 14089 Berlin, Germany.
+(2)Oncological Centre, Hospital Havelhöhe, 14089 Berlin, Germany.
+
+In early tumor development, cancer cells develop a plethora of strategies to 
+escape surveillance from the adaptive and innate immune system. Cancer 
+immunotherapies, in particular immune checkpoint inhibitors, are becoming a 
+highly promising cancer therapeutic approach that has remarkable increased 
+progress in combating various cancer types. Unfortunately, their mechanisms of 
+action induce some complications, such as inflammatory reactions and 
+immune-related adverse events. In the management of side effects during 
+anticancer therapy, complementary and integrative therapy approaches are 
+becoming of growing interest. Particularly, mistletoe, Viscum album L. (VA), has 
+a long traditional history of about 100 years as an add-on therapy of cancer 
+treatment in German-speaking countries. Besides antitumoral and quality of 
+life-promoting activities, VA applications reduce side effects of modern 
+conventional anticancer therapies and exert immunomodulatory characteristics. As 
+these properties may provide a good basis for a combination with modern 
+oncological therapies, the biological activities of VA applications and 
+mechanisms involved have to be understood. In this review, the impact of VA 
+compounds on different cellular pathways and immunological reactions in the 
+fight against cancerous cells is discussed.
+
+DOI: 10.1155/2019/5893017
+PMCID: PMC6500636
+PMID: 31118962
+
+
+13. Nat Rev Cancer. 2013 May;13(5):342-55. doi: 10.1038/nrc3495. Epub 2013 Apr
+18.
+
+Iron and cancer: more ore to be mined.
+
+Torti SV(1), Torti FM.
+
+Author information:
+(1)Departments of Molecular, Microbial and Structural Biology, University of 
+Connecticut Health Center, Farmington, Connecticut 06030, USA. storti@uchc.edu
+
+Iron is an essential nutrient that facilitates cell proliferation and growth. 
+However, iron also has the capacity to engage in redox cycling and free radical 
+formation. Therefore, iron can contribute to both tumour initiation and tumour 
+growth; recent work has also shown that iron has a role in the tumour 
+microenvironment and in metastasis. Pathways of iron acquisition, efflux, 
+storage and regulation are all perturbed in cancer, suggesting that 
+reprogramming of iron metabolism is a central aspect of tumour cell survival. 
+Signalling through hypoxia-inducible factor (HIF) and WNT pathways may 
+contribute to altered iron metabolism in cancer. Targeting iron metabolic 
+pathways may provide new tools for cancer prognosis and therapy.
+
+DOI: 10.1038/nrc3495
+PMCID: PMC4036554
+PMID: 23594855 [Indexed for MEDLINE]
+
+
+14. Nat Rev Cancer. 2022 Feb;22(2):102-113. doi: 10.1038/s41568-021-00417-2. Epub
+ 2021 Nov 11.
+
+Connecting copper and cancer: from transition metal signalling to metalloplasia.
+
+Ge EJ(1), Bush AI(2), Casini A(3), Cobine PA(4), Cross JR(5), DeNicola GM(6), 
+Dou QP(7)(8)(9)(10), Franz KJ(11), Gohil VM(12), Gupta 
+S(13)(14)(15)(16)(17)(18), Kaler SG(19), Lutsenko S(20), Mittal V(21)(22), 
+Petris MJ(23)(24)(25)(26), Polishchuk R(27), Ralle M(28), Schilsky ML(29), Tonks 
+NK(30), Vahdat LT(31), Van Aelst L(30), Xi D(32), Yuan P(33)(34), Brady 
+DC(35)(36)(37), Chang CJ(38)(39).
+
+Author information:
+(1)Department of Chemistry, University of California, Berkeley, Berkeley, CA, 
+USA.
+(2)The Florey Institute of Neuroscience and Mental Health, The University of 
+Melbourne, Parkville, VIC, Australia.
+(3)Chair of Medicinal and Bioinorganic Chemistry, Department of Chemistry, 
+Technical University of Munich, Garching, Germany.
+(4)Department of Biological Sciences, Auburn University, Auburn, AL, USA.
+(5)Donald B. and Catherine C. Marron Cancer Metabolism Center, Memorial Sloan 
+Kettering Cancer Center, New York, NY, USA.
+(6)Department of Cancer Physiology, H. Lee Moffitt Cancer Center, Tampa, FL, 
+USA.
+(7)Department of Oncology, School of Medicine, Wayne State University, Detroit, 
+MI, USA.
+(8)Department of Pharmacology, School of Medicine, Wayne State University, 
+Detroit, MI, USA.
+(9)Department of Pathology, School of Medicine, Wayne State University, Detroit, 
+MI, USA.
+(10)Barbara Ann Karmanos Cancer Institute, Wayne State University, Detroit, MI, 
+USA.
+(11)Department of Chemistry, Duke University, Durham, NC, USA.
+(12)Department of Biochemistry and Biophysics, Texas A&M University, College 
+Station, TX, USA.
+(13)Department of Medicine, Albert Einstein College of Medicine, New York, NY, 
+USA.
+(14)Department of Pathology, Albert Einstein College of Medicine, New York, NY, 
+USA.
+(15)Marion Bessin Liver Research Center, Albert Einstein College of Medicine, 
+New York, NY, USA.
+(16)Diabetes Research Center, Albert Einstein College of Medicine, New York, NY, 
+USA.
+(17)Irwin S. and Sylvia Chanin Institute for Cancer Research, Albert Einstein 
+College of Medicine, New York, NY, USA.
+(18)Ruth L. and David S. Gottesman Institute for Stem Cell and Regenerative 
+Medicine Research, Albert Einstein College of Medicine, New York, NY, USA.
+(19)Center for Gene Therapy, Abigail Wexner Research Institute, Nationwide 
+Children's Hospital, Columbus, OH, USA.
+(20)Department of Physiology, Johns Hopkins Medical Institutes, Baltimore, MD, 
+USA.
+(21)Department of Cardiothoracic Surgery, Neuberger Berman Foundation Lung 
+Cancer Research Center, Weill Cornell Medicine, New York, NY, USA.
+(22)Department of Cell and Developmental Biology, Weill Cornell Medicine, New 
+York, NY, USA.
+(23)Department of Biochemistry, University of Missouri, Columbia, MO, USA.
+(24)Department of Ophthalmology, University of Missouri, Columbia, MO, USA.
+(25)Genetics Area Program, University of Missouri, Columbia, MO, USA.
+(26)Christopher S. Bond Life Science Center, University of Missouri, Columbia, 
+MO, USA.
+(27)Telethon Institute of Genetics and Medicine, Pozzuoli, Italy.
+(28)Department of Molecular and Medical Genetics, Oregon Health and Sciences 
+University, Portland, OR, USA.
+(29)Section of Transplantation and Immunology, Division of Digestive Diseases, 
+Department of Medicine and Surgery, Yale University Medical Center, New Haven, 
+CT, USA.
+(30)Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.
+(31)Department of Medicine, Memorial Sloan Kettering Cancer Center, New York, 
+NY, USA.
+(32)National Cancer Institute, National Institutes of Health, Bethesda, MD, USA.
+(33)Center for the Investigation of Membrane Excitability Diseases, Washington 
+University School of Medicine, St Louis, MI, USA.
+(34)Department of Cell Biology and Physiology, Washington University School of 
+Medicine, St Louis, MI, USA.
+(35)Department of Cancer Biology, University of Pennsylvania, Philadelphia, PA, 
+USA. bradyd@pennmedicine.upenn.edu.
+(36)Abramson Family Cancer Research Institute, University of Pennsylvania, 
+Philadelphia, PA, USA. bradyd@pennmedicine.upenn.edu.
+(37)Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 
+USA. bradyd@pennmedicine.upenn.edu.
+(38)Department of Chemistry, University of California, Berkeley, Berkeley, CA, 
+USA. chrischang@berkeley.edu.
+(39)Department of Molecular and Cell Biology, University of California, 
+Berkeley, Berkeley, CA, USA. chrischang@berkeley.edu.
+
+Copper is an essential nutrient whose redox properties make it both beneficial 
+and toxic to the cell. Recent progress in studying transition metal signalling 
+has forged new links between researchers of different disciplines that can help 
+translate basic research in the chemistry and biology of copper into clinical 
+therapies and diagnostics to exploit copper-dependent disease vulnerabilities. 
+This concept is particularly relevant in cancer, as tumour growth and metastasis 
+have a heightened requirement for this metal nutrient. Indeed, the traditional 
+view of copper as solely an active site metabolic cofactor has been challenged 
+by emerging evidence that copper is also a dynamic signalling metal and 
+metalloallosteric regulator, such as for copper-dependent phosphodiesterase 3B 
+(PDE3B) in lipolysis, mitogen-activated protein kinase kinase 1 (MEK1) and MEK2 
+in cell growth and proliferation and the kinases ULK1 and ULK2 in autophagy. In 
+this Perspective, we summarize our current understanding of the connection 
+between copper and cancer and explore how challenges in the field could be 
+addressed by using the framework of cuproplasia, which is defined as regulated 
+copper-dependent cell proliferation and is a representative example of a broad 
+range of metalloplasias. Cuproplasia is linked to a diverse array of cellular 
+processes, including mitochondrial respiration, antioxidant defence, redox 
+signalling, kinase signalling, autophagy and protein quality control. 
+Identifying and characterizing new modes of copper-dependent signalling offers 
+translational opportunities that leverage disease vulnerabilities to this metal 
+nutrient.
+
+© 2021. Springer Nature Limited.
+
+DOI: 10.1038/s41568-021-00417-2
+PMCID: PMC8810673
+PMID: 34764459 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing interests N.K.T. is a member of the 
+Scientific Advisory Board of DepYmed Inc. V.M.G. is listed as an inventor on the 
+patent application PCT/US2019/041571 submitted by Texas A&M University entitled 
+“Compositions for the treatment of copper deficiency and methods of use”. D.C.B. 
+holds ownership in Merlon Inc. A.I.B. holds equity in Alterity Biotechnology 
+Ltd, Cogstate Ltd, Mesoblast Ltd and Collaborative Medicinal Development LLC and 
+is a paid consultant for Collaborative Medicinal Development Pty Ltd. L.T.V. is 
+a consultant for Berg Pharma, Osmol Therapeutics and Sema4, serves on the 
+advisory board of Seattle Genetics and Immunomedics/Gilead, and receives 
+research funding from Genentech, Arvinas, and Oncotheraphy Sciences. E.J.G, 
+A.C., P.A.C., J.R.C, G.M.D., Q.P.D., K.J.F., S.G., S.G.K., S.L., V.M., M.J.P., 
+R.P., M.R., M.L.S., L.V.A., D.X., P.Y. and C.J.C. declare no competing 
+interests.
+
+
+15. Nutrients. 2017 Nov 25;9(12):1286. doi: 10.3390/nu9121286.
+
+Zinc as a Gatekeeper of Immune Function.
+
+Wessels I(1), Maywald M(2), Rink L(3).
+
+Author information:
+(1)Institute of Immunology, Faculty of Medicine, University Hospital RWTH 
+Aachen, Pauwelsstr. 30, 52074 Aachen, Germany. iwessels@ukaachen.de.
+(2)Institute of Immunology, Faculty of Medicine, University Hospital RWTH 
+Aachen, Pauwelsstr. 30, 52074 Aachen, Germany. mmaywald@ukaachen.de.
+(3)Institute of Immunology, Faculty of Medicine, University Hospital RWTH 
+Aachen, Pauwelsstr. 30, 52074 Aachen, Germany. lrink@ukaachen.de.
+
+After the discovery of zinc deficiency in the 1960s, it soon became clear that 
+zinc is essential for the function of the immune system. Zinc ions are involved 
+in regulating intracellular signaling pathways in innate and adaptive immune 
+cells. Zinc homeostasis is largely controlled via the expression and action of 
+zinc "importers" (ZIP 1-14), zinc "exporters" (ZnT 1-10), and zinc-binding 
+proteins. Anti-inflammatory and anti-oxidant properties of zinc have long been 
+documented, however, underlying mechanisms are still not entirely clear. Here, 
+we report molecular mechanisms underlying the development of a pro-inflammatory 
+phenotype during zinc deficiency. Furthermore, we describe links between altered 
+zinc homeostasis and disease development. Consequently, the benefits of zinc 
+supplementation for a malfunctioning immune system become clear. This article 
+will focus on underlying mechanisms responsible for the regulation of cellular 
+signaling by alterations in zinc homeostasis. Effects of fast zinc flux, 
+intermediate "zinc waves", and late homeostatic zinc signals will be 
+discriminated. Description of zinc homeostasis-related effects on the activation 
+of key signaling molecules, as well as on epigenetic modifications, are included 
+to emphasize the role of zinc as a gatekeeper of immune function.
+
+DOI: 10.3390/nu9121286
+PMCID: PMC5748737
+PMID: 29186856 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare that they have no conflict 
+of interest.
+
+
+16. Nutrients. 2018 Sep 1;10(9):1203. doi: 10.3390/nu10091203.
+
+Selenium, Selenoproteins, and Immunity.
+
+Avery JC(1), Hoffmann PR(2).
+
+Author information:
+(1)Department of Cell and Molecular Biology, John A. Burns School of Medicine, 
+University of Hawaii, 651 Ilalo Street, Honolulu, HI 96813, USA. 
+jcavery@hawaii.edu.
+(2)Department of Cell and Molecular Biology, John A. Burns School of Medicine, 
+University of Hawaii, 651 Ilalo Street, Honolulu, HI 96813, USA. 
+peterrh@hawaii.edu.
+
+Selenium is an essential micronutrient that plays a crucial role in development 
+and a wide variety of physiological processes including effect immune responses. 
+The immune system relies on adequate dietary selenium intake and this nutrient 
+exerts its biological effects mostly through its incorporation into 
+selenoproteins. The selenoproteome contains 25 members in humans that exhibit a 
+wide variety of functions. The development of high-throughput omic approaches 
+and novel bioinformatics tools has led to new insights regarding the effects of 
+selenium and selenoproteins in human immuno-biology. Equally important are the 
+innovative experimental systems that have emerged to interrogate molecular 
+mechanisms underlying those effects. This review presents a summary of the 
+current understanding of the role of selenium and selenoproteins in regulating 
+immune cell functions and how dysregulation of these processes may lead to 
+inflammation or immune-related diseases.
+
+DOI: 10.3390/nu10091203
+PMCID: PMC6163284
+PMID: 30200430 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflicts of interest.
+
+
+17. Cell. 2022 Feb 17;185(4):585-602.e29. doi: 10.1016/j.cell.2021.12.039. Epub
+2022  Jan 19.
+
+Magnesium sensing via LFA-1 regulates CD8(+) T cell effector function.
+
+Lötscher J(1), Martí I Líndez AA(2), Kirchhammer N(3), Cribioli E(4), Giordano 
+Attianese GMP(4), Trefny MP(3), Lenz M(5), Rothschild SI(6), Strati P(7), Künzli 
+M(8), Lotter C(9), Schenk SH(9), Dehio P(1), Löliger J(1), Litzler L(8), 
+Schreiner D(8), Koch V(3), Page N(10), Lee D(1), Grählert J(1), Kuzmin D(11), 
+Burgener AV(1), Merkler D(10), Pless M(12), Balmer ML(13), Reith W(14), Huwyler 
+J(9), Irving M(4), King CG(8), Zippelius A(15), Hess C(16).
+
+Author information:
+(1)Department of Biomedicine, Immunobiology, University of Basel and University 
+Hospital of Basel, 4031 Basel, Switzerland.
+(2)Department of Biomedicine, Immunobiology, University of Basel and University 
+Hospital of Basel, 4031 Basel, Switzerland; Department of Pathology and 
+Immunology, Faculty of Medicine, University of Geneva, 1211 Geneva, Switzerland; 
+Department of Medicine, CITIID, Jeffrey Cheah Biomedical Centre, University of 
+Cambridge, Cambridge CB2 0AW, UK.
+(3)Department of Biomedicine, Cancer Immunology, University of Basel and 
+University Hospital of Basel, 4031 Basel, Switzerland.
+(4)Ludwig Institute for Cancer Research, University of Lausanne, 1066 Epalinges, 
+Switzerland; Department of Oncology, University Hospital of Lausanne, 1011 
+Lausanne, Switzerland.
+(5)University of Applied Science Northwestern Switzerland, Institute for 
+Ecopreneurship, 4132 Muttenz, Switzerland.
+(6)Division of Medical Oncology and Comprehensive Cancer Center, University 
+Hospital Basel, 4031 Basel, Switzerland; Swiss Group for Clinical Cancer 
+Research, 3008 Bern, Switzerland.
+(7)Department of Lymphoma and Myeloma, University of Texas MD Anderson Cancer 
+Center, Houston, TX 77030, USA.
+(8)Department of Biomedicine, Immune Cell Biology, University and University 
+Hospital of Basel, 4031 Basel, Switzerland.
+(9)Department of Pharmaceutical Sciences, Pharmaceutical Technology, University 
+of Basel, 4056 Basel, Switzerland.
+(10)Department of Pathology and Immunology, University of Geneva, Geneva, 
+Switzerland.
+(11)Hornet Therapeutics Ltd, London SW1Y 5ES, UK; Department of Medical 
+Oncology, Yale School of Medicine, New Haven, CT 06510, USA.
+(12)Swiss Group for Clinical Cancer Research, 3008 Bern, Switzerland; Department 
+of Oncology, Cantonal Hospital Winterthur, 8400 Winterthur, Switzerland.
+(13)Department of Biomedicine, Immunobiology, University of Basel and University 
+Hospital of Basel, 4031 Basel, Switzerland; Department for Biomedical Research 
+(DBMR), University Clinic for Diabetes, Endocrinology, Clinical Nutrition and 
+Metabolism, Inselspital, University of Bern, 3008 Bern, Switzerland; Diabetes 
+Center Berne (DCB), 3010 Bern, Switzerland.
+(14)Department of Pathology and Immunology, Faculty of Medicine, University of 
+Geneva, 1211 Geneva, Switzerland.
+(15)Department of Biomedicine, Cancer Immunology, University of Basel and 
+University Hospital of Basel, 4031 Basel, Switzerland; Division of Medical 
+Oncology and Comprehensive Cancer Center, University Hospital Basel, 4031 Basel, 
+Switzerland.
+(16)Department of Biomedicine, Immunobiology, University of Basel and University 
+Hospital of Basel, 4031 Basel, Switzerland; Department of Medicine, CITIID, 
+Jeffrey Cheah Biomedical Centre, University of Cambridge, Cambridge CB2 0AW, UK. 
+Electronic address: chess@uhbs.ch.
+
+Comment in
+    Nat Rev Immunol. 2022 Mar;22(3):144-145. doi: 10.1038/s41577-022-00688-2.
+    Trends Immunol. 2022 Apr;43(4):277-279. doi: 10.1016/j.it.2022.02.004.
+
+The relevance of extracellular magnesium in cellular immunity remains largely 
+unknown. Here, we show that the co-stimulatory cell-surface molecule LFA-1 
+requires magnesium to adopt its active conformation on CD8+ T cells, thereby 
+augmenting calcium flux, signal transduction, metabolic reprogramming, immune 
+synapse formation, and, as a consequence, specific cytotoxicity. Accordingly, 
+magnesium-sufficiency sensed via LFA-1 translated to the superior performance of 
+pathogen- and tumor-specific T cells, enhanced effectiveness of bi-specific 
+T cell engaging antibodies, and improved CAR T cell function. Clinically, low 
+serum magnesium levels were associated with more rapid disease progression and 
+shorter overall survival in CAR T cell and immune checkpoint antibody-treated 
+patients. LFA-1 thus directly incorporates information on the composition of the 
+microenvironment as a determinant of outside-in signaling activity. These 
+findings conceptually link co-stimulation and nutrient sensing and point to the 
+magnesium-LFA-1 axis as a therapeutically amenable biologic system.
+
+Copyright © 2021 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.cell.2021.12.039
+PMID: 35051368 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests J. Lötscher and C.H. 
+are inventors on a patent relating to this study filed by the University of 
+Basel (EP20/191392.8), which is being developed by a start-up company (Hornet 
+Therapeutics Ltd—Scientific Founder: C.H.). J.G. is an employee of Hornet 
+Therapeutics. The authors declare no other competing financial interests.
+
+
+18. Cancer Cell. 2009 Feb 3;15(2):124-34. doi: 10.1016/j.ccr.2008.12.019.
+
+Orai1 and STIM1 are critical for breast tumor cell migration and metastasis.
+
+Yang S(1), Zhang JJ, Huang XY.
+
+Author information:
+(1)Department of Physiology, Weill Medical College of Cornell University, New 
+York, NY 10065, USA.
+
+Tumor metastasis is the primary cause of death of cancer patients. Understanding 
+the molecular mechanisms underlying tumor metastasis will provide potential drug 
+targets. We report here that Orai1 and STIM1, both of which are involved in 
+store-operated calcium entry, are essential for breast tumor cell migration in 
+vitro and tumor metastasis in mice. Reduction of Orai1 or STIM1 by RNA 
+interference in highly metastatic human breast cancer cells or treatment with a 
+pharmacological inhibitor of store-operated calcium channels decreased tumor 
+metastasis in animal models. Our data demonstrate a role for Orai1 and STIM1 in 
+tumor metastasis and suggest store-operated calcium entry channels as potential 
+cancer therapeutic targets.
+
+DOI: 10.1016/j.ccr.2008.12.019
+PMID: 19185847 [Indexed for MEDLINE]
+
+
+19. Cell Res. 2020 Nov;30(11):966-979. doi: 10.1038/s41422-020-00395-4. Epub 2020
+ Aug 24.
+
+Manganese is critical for antitumor immune responses via cGAS-STING and improves 
+the efficacy of clinical immunotherapy.
+
+Lv M(#)(1)(2)(3), Chen M(#)(4), Zhang R(1)(2), Zhang W(5)(3), Wang C(1)(2), 
+Zhang Y(4), Wei X(1)(2), Guan Y(1)(2)(6), Liu J(4), Feng K(4), Jing M(1)(2), 
+Wang X(1)(2), Liu YC(5), Mei Q(7), Han W(8), Jiang Z(9)(10).
+
+Author information:
+(1)Key Laboratory of Cell Proliferation and Differentiation of the Ministry of 
+Education, School of Life Sciences, Peking University, Beijing, 100871, China.
+(2)Peking-Tsinghua Center for Life Sciences, Peking University, Beijing, 100871, 
+China.
+(3)Jill Roberts Institute for Research in Inflammatory Bowel Disease (JRI), 
+Weill Cornell Medicine, Cornell University, New York, NY, USA.
+(4)Department of Bio-therapeutic, the First Medical Center, Chinese PLA General 
+Hospital, Beijing, 100853, China.
+(5)Institute for Immunology, Peking-Tsinghua Center for Life Sciences, School of 
+Medicine, Tsinghua University, Beijing, 100084, China.
+(6)Experimental Immunology Branch, National Cancer Institute, National 
+Institutes of Health, Bethesda, MD, USA.
+(7)Department of Bio-therapeutic, the First Medical Center, Chinese PLA General 
+Hospital, Beijing, 100853, China. meiqnn@hotmail.com.
+(8)Department of Bio-therapeutic, the First Medical Center, Chinese PLA General 
+Hospital, Beijing, 100853, China. hanwdrsw69@yahoo.com.
+(9)Key Laboratory of Cell Proliferation and Differentiation of the Ministry of 
+Education, School of Life Sciences, Peking University, Beijing, 100871, China. 
+jiangzf@pku.edu.cn.
+(10)Peking-Tsinghua Center for Life Sciences, Peking University, Beijing, 
+100871, China. jiangzf@pku.edu.cn.
+(#)Contributed equally
+
+Comment in
+    Cell Mol Immunol. 2021 Jun;18(6):1607-1609. doi: 10.1038/s41423-021-00679-8.
+
+CD8+ T cell-mediated cancer clearance is often suppressed by the interaction 
+between inhibitory molecules like PD-1 and PD-L1, an interaction acts like 
+brakes to prevent T cell overreaction under normal conditions but is exploited 
+by tumor cells to escape the immune surveillance. Immune checkpoint inhibitors 
+have revolutionized cancer therapeutics by removing such brakes. Unfortunately, 
+only a minority of cancer patients respond to immunotherapies presumably due to 
+inadequate immunity. Antitumor immunity depends on the activation of the 
+cGAS-STING pathway, as STING-deficient mice fail to stimulate tumor-infiltrating 
+dendritic cells (DCs) to activate CD8+ T cells. STING agonists also enhance 
+natural killer (NK) cells to mediate the clearance of CD8+ T cell-resistant 
+tumors. Therefore STING agonists have been intensively sought after. We 
+previously discovered that manganese (Mn) is indispensable for the host defense 
+against cytosolic dsDNA by activating cGAS-STING. Here we report that Mn is also 
+essential in innate immune sensing of tumors and enhances adaptive immune 
+responses against tumors. Mn-insufficient mice had significantly enhanced tumor 
+growth and metastasis, with greatly reduced tumor-infiltrating CD8+ T cells. 
+Mechanically, Mn2+ promoted DC and macrophage maturation and tumor-specific 
+antigen presentation, augmented CD8+ T cell differentiation, activation and NK 
+cell activation, and increased memory CD8+ T cells. Combining Mn2+ with immune 
+checkpoint inhibition synergistically boosted antitumor efficacies and reduced 
+the anti-PD-1 antibody dosage required in mice. Importantly, a completed phase 1 
+clinical trial with the combined regimen of Mn2+ and anti-PD-1 antibody showed 
+promising efficacy, exhibiting type I IFN induction, manageable safety and 
+revived responses to immunotherapy in most patients with advanced metastatic 
+solid tumors. We propose that this combination strategy warrants further 
+clinical translation.
+
+DOI: 10.1038/s41422-020-00395-4
+PMCID: PMC7785004
+PMID: 32839553 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no competing interests.

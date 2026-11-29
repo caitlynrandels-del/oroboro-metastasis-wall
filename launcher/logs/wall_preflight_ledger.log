@@ -1,0 +1,8 @@
+
+===== 2026-11-28 16:41:12 MST python3 preflight_ledger.py (cwd /workspace/oroboro-metastasis-wall/code)
+PASS ledger coupling OFF is bit-identical to the wall tank (ledger only recorded) 0/30
+PASS ledger coupling ON: reconciliation + shade reconciliation failures 0 0
+PASS ledger params read via fixSyntax and validated by torch {'k_L': 0.03, 'H0': 1.0, 'w_encounter': 1.0, 'w_repair': 0.5, 'w_arrival': 1.0, 'heat_gain': 0.05}
+PASS timing window that never opens = baseline exactly 0/5
+PASS timing windows passed fixSyntax month checks [(1, 121), (13, 121), (25, 121), (49, 121), (73, 121), (97, 121), (1, 61)]
+PREFLIGHT_LEDGER PASS

@@ -1,0 +1,38 @@
+{
+  // Engineered-predator / signal-damping / containment layer (background: launcher/knowledge/claude_share_predator_carpet.md).
+  // ALL VALUES ARE ASSUMED analog parameters, not measured biology. Speculative modelling only; no clinical claims.
+  // Validated by fixSyntax (structure, bands) + the v4 redstone torch (probabilities) in predator.load_pred_params().
+  "base": {
+    "start": 1, "stop": 121,          // predator present in months [start, stop)
+    "dose": 60.0,                     // predator units released at 'start' (arbitrary units; K_half sets the scale)
+    "mobility": 0.6,                  // fraction of the population that re-homes to the cue each month
+    "w_sig": 1.0,                     // weight on the SAME homing signal field the disseminated cells use
+    "w_metab": 1.0,                   // weight on the metabolic cue (local overt mass -> hypoxia/acidity/lactate analog)
+    "kill_max": 0.5,                  // max monthly kill probability per settled cell at saturating predator density
+    "K_half": 2.0,                    // predator density at half-max kill
+    "repl_gain": 0.8,                 // predator units added per kill (replication on contact)
+    "decay": 0.12,                    // monthly clearance of the predator population
+    "dorm_protect": 0.7,              // 'don't eat me' protection of DORMANT cells (0 = none)
+    "eat_dormant": 1.0,               // 0 = overt-only predator (the 'hide' control)
+    "ignore_dont_eat_me": false,      // macrophage-like variant
+    "core_only": false,               // microbe-like variant: only acts in low-O2/low-pH (tumour-core) voxels
+    "core_thr": 0.5,                  // local mass density marking a core voxel
+    "burst": 0.0,                     // oncolytic variant: fraction redistributed to neighbouring voxels each month
+    "escape_hazard": 0.0,             // monthly probability the predator loses selectivity
+    "sel_loss": 0.6,                  // selectivity lost once escaped (on-target kill x (1-sel_loss))
+    "collateral_coef": 0.02,          // systemic cost per off-target predator-month after escape
+    "resist_gain": 0.0,               // target loss / heterogeneity: resistant fraction growth per kill
+    "resist_cap": 0.8,
+    "killswitch": false, "ks_cost": 2.0,   // kill switch fires when systemic cost exceeds ks_cost
+    "contain": false,                 // cubbies: predator confined to tumour voxels
+    "damp": 0.0,                      // carpet: signal damping (muffles homing/alarm signal, kills nothing)
+    "damp_selective": false,          // damp only near the tumour (else global, incl. blood compartment)
+    "damp_clearance": 0.6,            // fraction of the damping that also muffles the clearance response
+    "alarm_gain": 0.0, "alarm_trigger": 2.0, "alarm_decay": 0.25, "alarm_clear": 0.5, "alarm_exh": 0.6, "alarm_cost": 0.05, "alarm_cap": 6.0,
+    "deathseed_p": 0.0,               // dying cells seed new circulating cells (per kill)
+    "kill_inflam": 0.25,              // repair/heat ledger written per kill (inflammation from debris)
+    "starve": 0.0, "starve_col": 0.0, // energy starvation: mass growth and colonisation acceptance
+    "heat_marker_thr": 0.0, "heat_kill_p": 0.0,   // photothermal analog: local heat kill where the marker is present
+    "decoy": 0.0, "decoy_homing": 0.0             // tropism decoy: blocks the homing cues
+  }
+}
