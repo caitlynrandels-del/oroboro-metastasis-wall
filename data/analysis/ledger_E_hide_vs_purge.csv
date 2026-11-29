@@ -1,0 +1,25 @@
+candidate,family,archive_class,threshold_shift_by_mapping,purge_z_n_dormant,overt_z_n_overt,stuck_W,stuck_outcomes_W,robust_with_ledger_on,stuck_v2,stuck_v2_class
+curcumin,TM,overwrite/purge: dormant archive cleared,True,3.2386827938599714,2.9406226769744097,True,overt_any,overt_any,True,overwrite/purge: dormant archive cleared
+berberine,TM,"purge only: archive cleared, overt n.s.",False,3.7386115402509743,2.2224233678010092,False,,,False,
+artemisinin_DHA,TM,overwrite/purge: dormant archive cleared,True,6.183425875109453,4.6145021831660475,True,eliminated;reservoir;clear_frac;n_overt;n_dormant,eliminated;reservoir;clear_frac;n_overt;n_dormant,True,overwrite/purge: dormant archive cleared
+ginsenoside_Rg3,TM,overwrite/purge: dormant archive cleared,True,6.118387265359879,4.395794138843632,True,overt_any;eliminated;clear_frac;n_overt;n_dormant,overt_any;eliminated;clear_frac;n_overt;n_dormant,True,overwrite/purge: dormant archive cleared
+EGCG,TM,overwrite: threshold shift (col/perm) with archive flat,True,1.3034988481520629,2.2407570995526056,True,overt_any,overt_any,True,overwrite: threshold shift (col/perm) with archive flat
+resveratrol,TM,"purge only: archive cleared, overt n.s.",False,2.63721231861935,2.278128160122086,False,,,False,
+baicalin,TM,"purge only: archive cleared, overt n.s.",True,2.426396580584287,1.6415888942165964,False,,,False,
+triptolide,TM,"purge only: archive cleared, overt n.s.",True,2.774191031275531,2.171703414502339,False,,,False,
+astragalus_APS,TM,overwrite/purge: dormant archive cleared,False,3.437874676146734,0.8040430941212175,True,eliminated;clear_frac,eliminated;clear_frac,True,overwrite/purge: dormant archive cleared
+mistletoe_VA,TM,"hide: overt down, archive flat",False,2.2025446754040225,0.6401078387060286,True,clear_frac,clear_frac,True,"hide: overt down, archive flat"
+Fe,EL,no detectable effect,False,0.2844731434356099,-0.7904089628560015,False,,,False,
+Cu,EL,expose/feed: overt or archive up,True,0.14887561109471797,-2.635751550231707,False,,,False,
+Zn,EL,no detectable effect,False,0.4890379339163498,-0.5250840897987671,False,,,False,
+Se,EL,"purge only: archive cleared, overt n.s.",False,2.9085393038158687,0.2512704924117282,True,eliminated;reservoir;clear_frac,eliminated;clear_frac,True,"purge only: archive cleared, overt n.s."
+Mg,EL,"purge only: archive cleared, overt n.s.",False,3.8273844528937304,0.18201205320687724,True,reservoir;clear_frac;n_dormant,reservoir;clear_frac;n_dormant,True,"purge only: archive cleared, overt n.s."
+Ca,EL,expose/feed: overt or archive up,False,-2.727296324762522,-1.7602161090752595,False,,,False,
+Mn,EL,overwrite/purge: dormant archive cleared,False,4.693755157727409,1.1789396075651575,True,overt_any;eliminated;clear_frac;n_dormant,eliminated;clear_frac;n_dormant,True,overwrite/purge: dormant archive cleared
+annual_orbit,AS,no detectable effect,False,1.3826292631745163,0.08572875478784057,False,,,False,
+lunar_cycle,AS,no detectable effect,False,-0.8571643069003548,-0.3710977914933275,False,,,False,
+resonance_2to1,AS,no detectable effect,False,0.07854049190234334,1.2301814130225361,False,,,False,
+grav_capture,AS,expose/feed: overt or archive up,False,-0.630422700998776,-2.679520600874962,False,,,False,
+nbody_cluster,AS,no detectable effect,False,0.15077398830656086,-0.470820673360856,False,,,False,
+stellar_lifecycle,AS,no detectable effect,False,-0.09659549828408122,1.8373624240659248,False,,,False,
+popups,RV,no detectable effect,False,-1.17033381739453,-1.5751066835491323,True,eliminated,eliminated,True,no detectable effect

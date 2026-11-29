@@ -1,0 +1,17 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py
+==> running /workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py
+[oro-job wall 2026-11-28 16:08:55 MST] start; root=/workspace/oroboro-metastasis-wall; stages=['preflight', 'runs']; cwd=/workspace/oroboro-metastasis-wall/launcher/jobs/wall
+[oro-job wall 2026-11-28 16:08:55 MST] stage preflight: python3 preflight_wall.py
+    PASS fixSyntax multiplier band: NaN->1, 50->10, 2 unchanged
+    PASS protected source dirs unchanged (v4, eco-bio, schematic eco, launcher)
+    PREFLIGHT PASS 13/13
+[oro-job wall 2026-11-28 16:09:56 MST] stage preflight ok (61 s)
+[oro-job wall 2026-11-28 16:09:56 MST] stage runs: python3 run_wall.py
+    [W] seeds/type=1000 pairs=10000 P(overt) inj hw=0.0067 max coef hw=0.0160 t=945s
+    [W] seeds/type=1500 pairs=15000 P(overt) inj hw=0.0055 max coef hw=0.0132 t=1352s
+    [W] DONE stop=precision seeds/type=1500 pairs=15000 events=53298 recon_fail b/w=0/0 runtime=1354s
+    [MAX] seeds/type=400 pairs=4000 P(overt) inj hw=0.0045 max coef hw=0.0013 t=313s
+    [MAX] DONE stop=fixed seeds/type=400 pairs=4000 events=20000 recon_fail b/w=0/0 runtime=313s
+[oro-job wall 2026-11-28 16:37:45 MST] stage runs ok (1669 s)
+[oro-job wall 2026-11-28 16:37:45 MST] job finished

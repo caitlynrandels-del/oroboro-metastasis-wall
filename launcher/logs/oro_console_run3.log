@@ -1,0 +1,11 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py
+==> running /workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py
+[oro-job wall 2026-11-28 16:41:12 MST] start; root=/workspace/oroboro-metastasis-wall; stages=['preflight_ledger', 'analyze']; cwd=/workspace/oroboro-metastasis-wall/launcher/jobs/wall
+[oro-job wall 2026-11-28 16:41:12 MST] stage preflight_ledger: python3 preflight_ledger.py
+    PREFLIGHT_LEDGER PASS
+[oro-job wall 2026-11-28 16:41:49 MST] stage preflight_ledger ok (37 s)
+[oro-job wall 2026-11-28 16:41:49 MST] stage analyze: python3 analyze_wall.py
+    analysis written /workspace/oroboro-metastasis-wall/code/../data/analysis pairs 15000
+[oro-job wall 2026-11-28 16:42:38 MST] stage analyze ok (50 s)
+[oro-job wall 2026-11-28 16:42:38 MST] job finished

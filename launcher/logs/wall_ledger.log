@@ -1,0 +1,13 @@
+
+===== 2026-11-28 16:40:46 MST python3 run_ledger.py (cwd /workspace/oroboro-metastasis-wall/code)
+[LEDGER] seeds/type progress tasks=50/500 rows=9000 t=460s
+[LEDGER] seeds/type progress tasks=100/500 rows=18000 t=844s
+[LEDGER] seeds/type progress tasks=150/500 rows=27000 t=1238s
+[LEDGER] seeds/type progress tasks=200/500 rows=36000 t=1627s
+[LEDGER] seeds/type progress tasks=250/500 rows=37000 t=1709s
+[LEDGER] seeds/type progress tasks=300/500 rows=38000 t=1790s
+[LEDGER] seeds/type progress tasks=350/500 rows=39000 t=1869s
+[LEDGER] seeds/type progress tasks=400/500 rows=40000 t=1950s
+[LEDGER] seeds/type progress tasks=450/500 rows=41000 t=2028s
+[LEDGER] seeds/type progress tasks=500/500 rows=42000 t=2110s
+[LEDGER] DONE rows=42000 arms={'LW': 10000, 'OBS': 4000, 'T_1_121': 4000, 'T_13_121': 4000, 'T_25_121': 4000, 'T_49_121': 4000, 'T_73_121': 4000, 'T_97_121': 4000, 'T_1_61': 4000} recon_fail=0 events=10542 runtime=2113s

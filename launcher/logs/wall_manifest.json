@@ -1,0 +1,195 @@
+{
+ "stages": [
+  {
+   "stage": "preflight",
+   "cmd": [
+    "preflight_wall.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 16:08:55 MST",
+   "seconds": 61,
+   "end_mt": "2026-11-28 16:09:56 MST",
+   "log": "launcher/logs/wall_preflight.log"
+  },
+  {
+   "stage": "runs",
+   "cmd": [
+    "run_wall.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 16:09:56 MST",
+   "seconds": 1669,
+   "end_mt": "2026-11-28 16:37:45 MST",
+   "log": "launcher/logs/wall_runs.log"
+  },
+  {
+   "stage": "ledger",
+   "cmd": [
+    "run_ledger.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 16:40:46 MST",
+   "seconds": 2114,
+   "end_mt": "2026-11-28 17:16:00 MST",
+   "log": "launcher/logs/wall_ledger.log"
+  },
+  {
+   "stage": "analyze",
+   "cmd": [
+    "analyze_wall.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 17:16:12 MST",
+   "seconds": 11,
+   "end_mt": "2026-11-28 17:16:23 MST",
+   "log": "launcher/logs/wall_analyze.log"
+  },
+  {
+   "stage": "analyze_ledger",
+   "cmd": [
+    "analyze_ledger.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 17:16:23 MST",
+   "seconds": 4,
+   "end_mt": "2026-11-28 17:16:27 MST",
+   "log": "launcher/logs/wall_analyze_ledger.log"
+  },
+  {
+   "stage": "midi",
+   "cmd": [
+    "midi_wall.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 17:16:29 MST",
+   "seconds": 5,
+   "end_mt": "2026-11-28 17:16:34 MST",
+   "log": "launcher/logs/wall_midi.log"
+  },
+  {
+   "stage": "charts",
+   "cmd": [
+    "charts_wall.py"
+   ],
+   "rc": 0,
+   "start_mt": "2026-11-28 17:16:34 MST",
+   "seconds": 6,
+   "end_mt": "2026-11-28 17:16:40 MST",
+   "log": "launcher/logs/wall_charts.log"
+  }
+ ],
+ "invocations": [
+  {
+   "start_mt": "2026-11-28 16:08:55 MST",
+   "stages": [
+    "preflight",
+    "runs"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-wall/launcher/jobs/wall",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "parent_processes": [
+    {
+     "pid": 173657,
+     "cmd": "bash launcher/oro python launcher/jobs/wall"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 16:40:46 MST",
+   "stages": [
+    "ledger"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-wall/launcher/jobs/wall",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "parent_processes": [
+    {
+     "pid": 191011,
+     "cmd": "bash launcher/oro python launcher/jobs/wall"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 17:16:12 MST",
+   "stages": [
+    "analyze",
+    "analyze_ledger"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-wall/launcher/jobs/wall",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "parent_processes": [
+    {
+     "pid": 210818,
+     "cmd": "bash launcher/oro python launcher/jobs/wall"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 17:16:29 MST",
+   "stages": [
+    "midi",
+    "charts",
+    "guard"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-wall/launcher/jobs/wall",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "parent_processes": [
+    {
+     "pid": 211079,
+     "cmd": "bash launcher/oro python launcher/jobs/wall"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 17:20:38 MST",
+   "stages": [
+    "zip"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-wall/launcher/jobs/wall",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "parent_processes": [
+    {
+     "pid": 213986,
+     "cmd": "bash launcher/oro python launcher/jobs/wall"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 17:20:43 MST",
+   "stages": [
+    "zip"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-wall/launcher/jobs/wall",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "parent_processes": [
+    {
+     "pid": 214068,
+     "cmd": "bash launcher/oro python launcher/jobs/wall"
+    }
+   ]
+  }
+ ]
+}

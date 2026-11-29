@@ -1,0 +1,6 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py
+==> running /workspace/oroboro-metastasis-wall/launcher/jobs/wall/main.py
+[oro-job wall 2026-11-28 16:57:31 MST] start; root=/workspace/oroboro-metastasis-wall; stages=['review']; cwd=/workspace/oroboro-metastasis-wall/launcher/jobs/wall
+[oro-job wall 2026-11-28 16:57:31 MST] stage review: python3 review_pass.py
+    PASS v4 calibrated parameters pass the torch unchanged

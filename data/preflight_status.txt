@@ -1,0 +1,14 @@
+PASS 13/13
+PASS fixSyntax: spec normalised to 24 candidates 66 load events
+PASS fixSyntax fixture: repairs quotes/trailing commas, alias, drops unknown channel + duplicate, neutral for bad direction & beta 10 events
+PASS fixSyntax multiplier band: NaN->1, 50->10, 2 unchanged 
+PASS redstone torch (v4 update_sequence.torch) self-test: clamp, numeric string, NaN rejected 
+PASS baseline (no injection) is bit-identical to eco.run_tank (CC_OFF/CC_ON), no torch/fixSyntax events 0/40 mismatches
+PASS injected tanks deterministic 0/40
+PASS pairing: identical base parameter draws (all non-injected keys) in baseline and injected tank 0/40
+PASS pairing: identical mid-run shock schedule 0/40
+PASS injected tanks: reconciliation + shade reconciliation failures 0 0
+PASS forced extremes: torch fires and corrects, fixSyntax clamps, reconciliation 0 torch calls 121, corrections 121, fixSyntax 600
+PASS joint design: mean inclusion ~0.5, Fe availability spans -1..+1 0.502
+PASS MIDI writer round trip 
+PASS protected source dirs unchanged (v4, eco-bio, schematic eco, launcher) 

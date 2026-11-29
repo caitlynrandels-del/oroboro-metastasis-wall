@@ -1,0 +1,34 @@
+{
+ "before": {
+  "oroboro-multidb-sim-v4": "973d42b19429d0fbdd1d34b0fc964d25646aa0fcb45a845bc77b2fa24596eba9",
+  "oroboro-metastasis-ecosystem-bio": "6c1dc5bf499655b798966127edbc93f1fd73ff7bd2ac421a1ec6e218a7faea97",
+  "oroboro-metastasis-ecosystem": "14e0bd14fb3f57ff250c37d7c90edf35847a18ad5f3e43923a42ab77d1507fe6",
+  "oroboro-launcher": "0394fa2da9f18eff8c47a901e20fa82d48ff625a11fd1b8e188afce4fff6ed94"
+ },
+ "after": {
+  "oroboro-multidb-sim-v4": "973d42b19429d0fbdd1d34b0fc964d25646aa0fcb45a845bc77b2fa24596eba9",
+  "oroboro-metastasis-ecosystem-bio": "6c1dc5bf499655b798966127edbc93f1fd73ff7bd2ac421a1ec6e218a7faea97",
+  "oroboro-metastasis-ecosystem": "14e0bd14fb3f57ff250c37d7c90edf35847a18ad5f3e43923a42ab77d1507fe6",
+  "oroboro-launcher": "63a7055a9d0eb4e0b4cb5c62faac767760daf0acff9098963de2441cae3b1162"
+ },
+ "after_excluding_knowledge_dir": {
+  "oroboro-multidb-sim-v4": "973d42b19429d0fbdd1d34b0fc964d25646aa0fcb45a845bc77b2fa24596eba9",
+  "oroboro-metastasis-ecosystem-bio": "6c1dc5bf499655b798966127edbc93f1fd73ff7bd2ac421a1ec6e218a7faea97",
+  "oroboro-metastasis-ecosystem": "14e0bd14fb3f57ff250c37d7c90edf35847a18ad5f3e43923a42ab77d1507fe6",
+  "oroboro-launcher": "0394fa2da9f18eff8c47a901e20fa82d48ff625a11fd1b8e188afce4fff6ed94"
+ },
+ "unchanged_raw": {
+  "oroboro-multidb-sim-v4": true,
+  "oroboro-metastasis-ecosystem-bio": true,
+  "oroboro-metastasis-ecosystem": true,
+  "oroboro-launcher": false
+ },
+ "unchanged_excluding_user_added_knowledge_note": {
+  "oroboro-multidb-sim-v4": true,
+  "oroboro-metastasis-ecosystem-bio": true,
+  "oroboro-metastasis-ecosystem": true,
+  "oroboro-launcher": true
+ },
+ "unchanged": true,
+ "checked_mt": "2026-11-28 17:16:47 MST"
+}

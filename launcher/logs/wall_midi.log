@@ -1,0 +1,224 @@
+
+===== 2026-11-28 17:16:29 MST python3 midi_wall.py (cwd /workspace/oroboro-metastasis-wall/code)
+[
+ {
+  "name": "pair_prevented_Colorectal_k2_spOFF_base",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 11,
+  "state_changes": 11,
+  "silent_months": 99,
+  "notes": 22,
+  "levy_total": 122.24647977294697,
+  "first_note_month": 21,
+  "midi": "pair_prevented_Colorectal_k2_spOFF_base.mid",
+  "channel_tracks": 0,
+  "event_hits": 0,
+  "arm": "base",
+  "overt": 4,
+  "included": []
+ },
+ {
+  "name": "pair_prevented_Colorectal_k2_spOFF_inj",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 3,
+  "state_changes": 2,
+  "silent_months": 109,
+  "notes": 11,
+  "levy_total": 26.25963456584249,
+  "first_note_month": 21,
+  "midi": "pair_prevented_Colorectal_k2_spOFF_inj.mid",
+  "channel_tracks": 7,
+  "event_hits": 1,
+  "arm": "inj",
+  "overt": 0,
+  "included": [
+   "curcumin",
+   "berberine",
+   "artemisinin_DHA",
+   "ginsenoside_Rg3",
+   "EGCG",
+   "resveratrol",
+   "baicalin",
+   "mistletoe_VA",
+   "Se",
+   "Ca",
+   "annual_orbit",
+   "lunar_cycle",
+   "grav_capture",
+   "popups"
+  ]
+ },
+ {
+  "name": "pair_induced_Prostate_k2_spOFF_base",
+  "lineages": [
+   "Prostate"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 6,
+  "state_changes": 8,
+  "silent_months": 100,
+  "notes": 21,
+  "levy_total": 27.600434134654638,
+  "first_note_month": 5,
+  "midi": "pair_induced_Prostate_k2_spOFF_base.mid",
+  "channel_tracks": 0,
+  "event_hits": 0,
+  "arm": "base",
+  "overt": 0,
+  "included": []
+ },
+ {
+  "name": "pair_induced_Prostate_k2_spOFF_inj",
+  "lineages": [
+   "Prostate"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 9,
+  "state_changes": 14,
+  "silent_months": 99,
+  "notes": 23,
+  "levy_total": 48.01899686571986,
+  "first_note_month": 5,
+  "midi": "pair_induced_Prostate_k2_spOFF_inj.mid",
+  "channel_tracks": 6,
+  "event_hits": 1,
+  "arm": "inj",
+  "overt": 1,
+  "included": [
+   "artemisinin_DHA",
+   "EGCG",
+   "resveratrol",
+   "baicalin",
+   "Fe",
+   "Cu",
+   "Se",
+   "Mg",
+   "Ca",
+   "Mn",
+   "popups"
+  ]
+ },
+ {
+  "name": "pair_both_overt_Colorectal_k2_spON_base",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 8,
+  "state_changes": 12,
+  "silent_months": 111,
+  "notes": 9,
+  "levy_total": 51.861363135478,
+  "first_note_month": 52,
+  "midi": "pair_both_overt_Colorectal_k2_spON_base.mid",
+  "channel_tracks": 0,
+  "event_hits": 0,
+  "arm": "base",
+  "overt": 2,
+  "included": []
+ },
+ {
+  "name": "pair_both_overt_Colorectal_k2_spON_inj",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 9,
+  "state_changes": 12,
+  "silent_months": 114,
+  "notes": 6,
+  "levy_total": 43.66424927280221,
+  "first_note_month": 52,
+  "midi": "pair_both_overt_Colorectal_k2_spON_inj.mid",
+  "channel_tracks": 7,
+  "event_hits": 1,
+  "arm": "inj",
+  "overt": 2,
+  "included": [
+   "curcumin",
+   "berberine",
+   "artemisinin_DHA",
+   "ginsenoside_Rg3",
+   "EGCG",
+   "resveratrol",
+   "baicalin",
+   "mistletoe_VA",
+   "Se",
+   "Ca",
+   "annual_orbit",
+   "lunar_cycle",
+   "grav_capture",
+   "popups"
+  ]
+ },
+ {
+  "name": "pair_MAX_Melanoma_k0_spOFF_base",
+  "lineages": [
+   "Melanoma"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 4,
+  "state_changes": 3,
+  "silent_months": 118,
+  "notes": 2,
+  "levy_total": 20.011112137877316,
+  "first_note_month": 83,
+  "midi": "pair_MAX_Melanoma_k0_spOFF_base.mid",
+  "channel_tracks": 0,
+  "event_hits": 0,
+  "arm": "base",
+  "overt": 1,
+  "included": []
+ },
+ {
+  "name": "pair_MAX_Melanoma_k0_spOFF_inj",
+  "lineages": [
+   "Melanoma"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 3,
+  "state_changes": 3,
+  "silent_months": 118,
+  "notes": 2,
+  "levy_total": 5.544430072486894,
+  "first_note_month": 77,
+  "midi": "pair_MAX_Melanoma_k0_spOFF_inj.mid",
+  "channel_tracks": 11,
+  "event_hits": 16,
+  "arm": "inj",
+  "overt": 0,
+  "included": [
+   "curcumin",
+   "berberine",
+   "artemisinin_DHA",
+   "ginsenoside_Rg3",
+   "EGCG",
+   "resveratrol",
+   "baicalin",
+   "triptolide",
+   "astragalus_APS",
+   "mistletoe_VA",
+   "Fe",
+   "Cu",
+   "Zn",
+   "Se",
+   "Mg",
+   "Ca",
+   "Mn",
+   "annual_orbit",
+   "lunar_cycle",
+   "resonance_2to1",
+   "grav_capture",
+   "nbody_cluster",
+   "stellar_lifecycle",
+   "popups"
+  ]
+ }
+]
+midi written 8

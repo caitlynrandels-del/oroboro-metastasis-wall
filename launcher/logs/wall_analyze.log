@@ -1,0 +1,42 @@
+
+===== 2026-11-28 16:41:49 MST python3 analyze_wall.py (cwd /workspace/oroboro-metastasis-wall/code)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:30: RuntimeWarning: invalid value encountered in scalar divide
+  p = 2 * stats.norm.sf(np.abs(t)); r2 = 1 - (e ** 2).sum() / ((y - y.mean()) ** 2).sum()
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:251: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:251: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:252: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:252: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:251: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:251: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:252: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:252: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+analysis written /workspace/oroboro-metastasis-wall/code/../data/analysis pairs 15000
+
+===== 2026-11-28 17:16:12 MST python3 analyze_wall.py (cwd /workspace/oroboro-metastasis-wall/code)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:30: RuntimeWarning: invalid value encountered in scalar divide
+  p = 2 * stats.norm.sf(np.abs(t)); r2 = 1 - (e ** 2).sum() / ((y - y.mean()) ** 2).sum()
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:263: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:263: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:264: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:264: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:263: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:263: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  dark_share = lambda t: df[f"{t}_shade_dark"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:264: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+/workspace/oroboro-metastasis-wall/code/analyze_wall.py:264: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  act_share = lambda t: df[f"{t}_shade_active"] / (df[[f"{t}_shade_{b}" for b in eco.BAND]].sum(1)).clip(lower=1)
+analysis written /workspace/oroboro-metastasis-wall/code/../data/analysis pairs 15000
