@@ -27,8 +27,3 @@ Start here:
 - **Effect sizes reflect assumed strengths**, so they show which channels carry through the model, not real-world potency.
 - Most of the outcome in each pair is already set by the starting random draw (only about 6% of pairs flip), so the candidate effects are small relative to baseline variation.
 - Raw run dumps (`data/runs/*.pkl`, event logs), `.mid` files and the compressed validator log were not uploaded (see `SKIPPED_FILES.md`). The MIDI state text files and the encoding summary are included.
-
-## Copyright / License
-Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
-
-Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
